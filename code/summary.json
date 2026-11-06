@@ -1,0 +1,12 @@
+{
+  "id": "osf_r463t",
+  "cid": "osf:r463t",
+  "format": "nirs",
+  "n_selected": 34,
+  "n_ok": 34,
+  "n_fail": 0,
+  "subjects": 34,
+  "hours": 5.65,
+  "rt_all": true,
+  "converter_commit": "d23b519bff"
+}

@@ -1,0 +1,48 @@
+{
+  "TaskName": "beliefvideos",
+  "SamplingFrequency": 50.0,
+  "NIRSChannelCount": 24,
+  "NIRSSourceOptodeCount": 4,
+  "NIRSDetectorOptodeCount": 20,
+  "RecordingDuration": 404.0,
+  "RecordingType": "continuous",
+  "TaskDescription": "Infants (about 6-9 months) watched video clips of a person, a puppet and an object: each run = an introductory event with a new person and object followed by three test events in random order, true belief (TB, the person watches the puppet move the object), false belief (FB, the person turns her head away just before the object is moved) and direct perception (DP, head turn as in FB but transparent boxes); up to 4 runs, stopped when the infant became inattentive or fussy (Hyde et al. 2018, J Neurosci 38:4264, Stimuli & Design, Procedure). Data of Experiments 1 and 2 of Hyde et al. 2018, re-used in the longitudinal follow-up of Liu, Moss, Ting and Hyde 2025 (Cortex 184:96-105).",
+  "Manufacturer": "TechEn",
+  "ManufacturersModelName": "CW6",
+  "FactsProvenance": {
+    "wavelengths": {
+      "Value": [
+        690.0,
+        830.0
+      ],
+      "Confidence": "stated",
+      "Source": "release Data/Raw/fNIRS/E[12] raw files/*.nirs: Homer SD.Lambda [690 830] in all 76 files (goal300 Job g3w2-h13-r463t-insp); Hyde, Simon, Ting, Nikolaeva 2018, J Neurosci 38(18):4264-4274, doi:10.1523/JNEUROSCI.0264-17.2018 (accepted manuscript, PsyArXiv osf.io/txqny), Methods 'fNIRS recordings'",
+      "Quote": "SD.Lambda = [690 830]; paper: 'A TechEn CW6 (continuous wave) NIRS system with 8 light (Four 690 nm and four 830 nm wavelength) sources'"
+    },
+    "sampling_frequency": {
+      "Value": 50.0,
+      "Confidence": "stated",
+      "Source": "release .nirs time vectors (step 0.02 s in every file, min = max, Job g3w2-h13-r463t-insp) and Hyde, Simon, Ting, Nikolaeva 2018, J Neurosci 38(18):4264-4274, doi:10.1523/JNEUROSCI.0264-17.2018 (accepted manuscript, PsyArXiv osf.io/txqny), Methods 'fNIRS recordings'",
+      "Quote": "... to measure the cortical hemodynamic response at 50 Hz"
+    },
+    "device": {
+      "Value": "TechEn CW6 continuous-wave fNIRS; Experiment 1: 4 source positions (690 + 830 nm each), 4 detectors, 12-channel right-hemisphere probe, 2.5 cm spacing; Experiment 2: modified probe, 10 channels in the release files",
+      "Confidence": "paper",
+      "Source": "Hyde, Simon, Ting, Nikolaeva 2018, J Neurosci 38(18):4264-4274, doi:10.1523/JNEUROSCI.0264-17.2018 (accepted manuscript, PsyArXiv osf.io/txqny), Methods 'fNIRS recordings'; Experiment 2: 'data recording ... were pre-specified and almost entirely the same as those in Experiment 1. The main difference was that we used a modified optical head probe'",
+      "Quote": "A TechEn CW6 (continuous wave) NIRS system with 8 light (Four 690 nm and four 830 nm wavelength) sources and four light detectors ... a custom 12-channel probe covering ... the right hemisphere (6 temporal-parietal channels and 6 frontal channels)",
+      "Note": "files agree: E1 SD.MeasList 24 rows = 12 pairs x 2 wavelengths (sources 1-4, detectors 1-4 and 17-20), E2 20 rows = 10 pairs"
+    },
+    "channel_kinds": {
+      "Value": "raw CW light intensity (Homer d, SNIRF dataType 1); E1 24 channels = 12 pairs x 2 wavelengths, E2 20 channels = 10 pairs x 2 wavelengths",
+      "Confidence": "stated",
+      "Source": "release .nirs: d positive only (min 0.57, max 2.8e7 over the 76 files, no NaN, no negative values; Job g3w2-h13-r463t-insp, insp.json), SD.MeasList; Homer2Configuration/infantnirspreprocessing.cfg starts with hmrIntensity2OD on d; Hyde et al. 2018 Data processing: 'Raw intensity data from each channel in each run was subjected to an automatic pruning algorithm'",
+      "Quote": "@ hmrIntensity2OD dod (d"
+    },
+    "events": {
+      "Value": "stimulus marks of all run files per infant merged; s column 1 = DP (direct perception), 2 = TB (true belief), 3 = FB (false belief); one mark per condition per run",
+      "Confidence": "stated",
+      "Source": "release Code/Data processing and Analysis/fNIRS data processing Matlab code/fNIRS_analysis_cortex.m (condition index order of Homer2 dcAvg = CondNames '1','2','3'); run-per-file structure: Hyde et al. 2018 Data processing; marks read in Job g3w2-h13-r463t-insp2 (76 files, 228 marks, 76 per condition)",
+      "Quote": "finalextract_DP(:,2)=subchandata(:,3,3)-subchandata(:,3,1); ... xlswrite(\"finalextractFB_DP.xlsx\" ...); subchandata(:,3,3)-subchandata(:,3,2) -> finalextractFB_TB; subchandata(:,3,1)-subchandata(:,3,2) -> finalextractDP_TB; Hyde 2018: 'each run of the experiment was isolated from the continuous data and processed as a separate file'"
+    }
+  }
+}

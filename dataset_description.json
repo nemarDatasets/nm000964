@@ -1,0 +1,31 @@
+{
+  "Name": "Infant fNIRS over temporal-parietal and frontal cortex during false- and true-belief videos (Liu et al. 2025)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "unknown",
+  "Authors": [
+    "Yiyu Liu",
+    "Daniel C. Hyde"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.17605/osf.io/r463t",
+    "https://osf.io/r463t/",
+    "https://doi.org/10.1016/j.cortex.2024.11.023",
+    "https://doi.org/10.1523/JNEUROSCI.0264-17.2018"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "d23b519bff",
+      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.17605/osf.io/r463t",
+      "URL": "https://osf.io/r463t/"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1016/j.cortex.2024.11.023)."
+}

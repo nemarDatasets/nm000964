@@ -1,0 +1,46 @@
+{
+  "facts": {
+    "wavelengths": {
+      "value": [
+        690.0,
+        830.0
+      ],
+      "confidence": "stated",
+      "source": "release Data/Raw/fNIRS/E[12] raw files/*.nirs: Homer SD.Lambda [690 830] in all 76 files (goal300 Job g3w2-h13-r463t-insp); Hyde, Simon, Ting, Nikolaeva 2018, J Neurosci 38(18):4264-4274, doi:10.1523/JNEUROSCI.0264-17.2018 (accepted manuscript, PsyArXiv osf.io/txqny), Methods 'fNIRS recordings'",
+      "quote": "SD.Lambda = [690 830]; paper: 'A TechEn CW6 (continuous wave) NIRS system with 8 light (Four 690 nm and four 830 nm wavelength) sources'"
+    },
+    "sampling_frequency": {
+      "value": 50.0,
+      "confidence": "stated",
+      "source": "release .nirs time vectors (step 0.02 s in every file, min = max, Job g3w2-h13-r463t-insp) and Hyde, Simon, Ting, Nikolaeva 2018, J Neurosci 38(18):4264-4274, doi:10.1523/JNEUROSCI.0264-17.2018 (accepted manuscript, PsyArXiv osf.io/txqny), Methods 'fNIRS recordings'",
+      "quote": "... to measure the cortical hemodynamic response at 50 Hz"
+    },
+    "device": {
+      "value": "TechEn CW6 continuous-wave fNIRS; Experiment 1: 4 source positions (690 + 830 nm each), 4 detectors, 12-channel right-hemisphere probe, 2.5 cm spacing; Experiment 2: modified probe, 10 channels in the release files",
+      "confidence": "paper",
+      "source": "Hyde, Simon, Ting, Nikolaeva 2018, J Neurosci 38(18):4264-4274, doi:10.1523/JNEUROSCI.0264-17.2018 (accepted manuscript, PsyArXiv osf.io/txqny), Methods 'fNIRS recordings'; Experiment 2: 'data recording ... were pre-specified and almost entirely the same as those in Experiment 1. The main difference was that we used a modified optical head probe'",
+      "quote": "A TechEn CW6 (continuous wave) NIRS system with 8 light (Four 690 nm and four 830 nm wavelength) sources and four light detectors ... a custom 12-channel probe covering ... the right hemisphere (6 temporal-parietal channels and 6 frontal channels)",
+      "note": "files agree: E1 SD.MeasList 24 rows = 12 pairs x 2 wavelengths (sources 1-4, detectors 1-4 and 17-20), E2 20 rows = 10 pairs"
+    },
+    "channel_kinds": {
+      "value": "raw CW light intensity (Homer d, SNIRF dataType 1); E1 24 channels = 12 pairs x 2 wavelengths, E2 20 channels = 10 pairs x 2 wavelengths",
+      "confidence": "stated",
+      "source": "release .nirs: d positive only (min 0.57, max 2.8e7 over the 76 files, no NaN, no negative values; Job g3w2-h13-r463t-insp, insp.json), SD.MeasList; Homer2Configuration/infantnirspreprocessing.cfg starts with hmrIntensity2OD on d; Hyde et al. 2018 Data processing: 'Raw intensity data from each channel in each run was subjected to an automatic pruning algorithm'",
+      "quote": "@ hmrIntensity2OD dod (d"
+    },
+    "events": {
+      "value": "stimulus marks of all run files per infant merged; s column 1 = DP (direct perception), 2 = TB (true belief), 3 = FB (false belief); one mark per condition per run",
+      "confidence": "stated",
+      "source": "release Code/Data processing and Analysis/fNIRS data processing Matlab code/fNIRS_analysis_cortex.m (condition index order of Homer2 dcAvg = CondNames '1','2','3'); run-per-file structure: Hyde et al. 2018 Data processing; marks read in Job g3w2-h13-r463t-insp2 (76 files, 228 marks, 76 per condition)",
+      "quote": "finalextract_DP(:,2)=subchandata(:,3,3)-subchandata(:,3,1); ... xlswrite(\"finalextractFB_DP.xlsx\" ...); subchandata(:,3,3)-subchandata(:,3,2) -> finalextractFB_TB; subchandata(:,3,1)-subchandata(:,3,2) -> finalextractDP_TB; Hyde 2018: 'each run of the experiment was isolated from the continuous data and processed as a separate file'"
+    }
+  },
+  "confidence_classes": {
+    "stated": "stated by the data release",
+    "paper": "stated by the associated paper",
+    "device-spec": "from the device specification, not the dataset",
+    "software-convention": "from the documented export convention of the software, not the dataset",
+    "derived-from-data": "derived from the data, not stated by the release"
+  },
+  "rule": "Find missing facts in the release, paper, device specification, software convention or data; record source, quote and confidence; never invent a value"
+}

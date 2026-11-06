@@ -1,0 +1,20 @@
+{
+  "participant_id": {
+    "Description": "BIDS subject label (source code kept when it is a plain code; otherwise replaced by p### to avoid identifying names)"
+  },
+  "group": {
+    "Description": "Release folder: E1 = 'E1 raw files' (Experiment 1 of Hyde et al. 2018, 12-channel right-hemisphere probe), E2 = 'E2 raw files' (Experiment 2, modified probe over right TPJ and left medial prefrontal cortex)",
+    "Levels": {
+      "E1": "Experiment 1 of Hyde et al. 2018",
+      "E2": "Experiment 2 of Hyde et al. 2018"
+    }
+  },
+  "infant_age_days": {
+    "Description": "Age at the infant fNIRS session in days (release table Data/AllProcessed/BrainBehaviorToM.csv, column InfantAgeD)",
+    "Units": "day"
+  },
+  "followup_age_days": {
+    "Description": "Age at the childhood follow-up (behavioural theory of mind / executive function testing, not in this BIDS tree) in days (BrainBehaviorToM.csv, column ChildAgeD)",
+    "Units": "day"
+  }
+}
