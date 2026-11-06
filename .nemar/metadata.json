@@ -1,0 +1,83 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "enriched",
+  "authors": {
+    "Yiyu Liu": {
+      "orcid": "0009-0001-0877-4794"
+    },
+    "Daniel C. Hyde": {
+      "orcid": "0000-0001-9888-5916"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.17605/osf.io/r463t",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1016/j.cortex.2024.11.023",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1523/JNEUROSCI.0264-17.2018",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000964",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000964",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Infant fNIRS over temporal-parietal and frontal cortex during false- and true-belief videos (Liu et al. 2025)",
+  "license": "unknown",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "181 MB (35 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "Raw continuous-wave fNIRS recordings from 34 infants (about 6-9 months old) who watched false-belief, true-belief and direct-perception videos. Signals were recorded over the right temporal-parietal junction and frontal cortex with a TechEn CW6 system (690 and 830 nm, 50 Hz). The data come from Experiments 1 and 2 of Hyde et al. 2018 and were used to relate infant neural sensitivity to others' beliefs to later theory of mind reasoning in childhood. This copy is converted to BIDS-NIRS in SNIRF format.",
+  "methods_description": "Infants were recorded with a TechEn CW6 continuous-wave fNIRS system (four 690 nm and four 830 nm sources, four detectors) using a custom 12-channel probe over the right hemisphere (6 temporal-parietal and 6 frontal channels). Sampling rate was 50 Hz. Each infant has one continuous recording of about 5-15 minutes. Stimulus marks (direct perception, true belief, false belief) are stored in events.tsv. Source Homer .nirs files were converted to SNIRF without filtering or resampling.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "near-infrared spectroscopy"
+    },
+    {
+      "term": "infant"
+    },
+    {
+      "term": "theory of mind"
+    },
+    {
+      "term": "temporal-parietal junction"
+    },
+    {
+      "term": "false belief"
+    },
+    {
+      "term": "Infant",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007223"
+    }
+  ],
+  "source_hash": "54768d847b8e5893f9accd8f40e68377f3c648c18573bfa7f8b8791c34f736e8"
+}
