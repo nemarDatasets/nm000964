@@ -76,3 +76,9 @@ Acquisition facts that the recording files do not state, with where each value c
 - access: public OSF project; the paper's data statement (Liu et al. 2025): 'The data and code used to generate statistical test results reported in this manuscript are currently available at https://osf.io/r463t/. Stimulus videos for the infant fNIRS portion will not be made publicly available because the people in the videos did not consent to public posting.'.
 - per-infant sex and the stimulus videos are not in the release; the length of each test video is not stated in the files.
 
+## Source data, code and quality checks (version 1.0.1)
+
+- sourcedata/osf_r463t/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
+- code/qc/: unit check OK; channel layout VARIES, 3 outlier recordings.

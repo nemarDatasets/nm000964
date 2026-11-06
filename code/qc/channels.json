@@ -1,0 +1,97 @@
+{
+ "id": "osf_r463t",
+ "qc_version": "qc-1",
+ "n_recordings": 34,
+ "n_read": 34,
+ "channels_per_recording": {
+  "20": 20,
+  "24": 14
+ },
+ "n_subjects": 34,
+ "recordings_per_subject": {
+  "1": 34
+ },
+ "channels_per_subject_max": {
+  "20": 20,
+  "24": 14
+ },
+ "sources_used": {
+  "4": 34
+ },
+ "detectors_used": {
+  "7": 20,
+  "8": 14
+ },
+ "sd_pairs": {
+  "10": 20,
+  "12": 14
+ },
+ "wavelengths": {
+  "690,830": 34
+ },
+ "channel_types_total": {
+  "raw": 736
+ },
+ "channel_type_sets": {
+  "raw:24": 14,
+  "raw:20": 20
+ },
+ "short_pairs": {
+  "0": 34
+ },
+ "short_how": {
+  "3D distance < 15 mm": 34
+ },
+ "layout_signatures": 2,
+ "layout_main_share": 0.588,
+ "outlier_recordings": [
+  {
+   "file": "sub-118/nirs/sub-118_task-beliefvideos_nirs.snirf",
+   "subject": "118",
+   "why": [
+    "signal SD outlier (z=4.71)"
+   ]
+  },
+  {
+   "file": "sub-12/nirs/sub-12_task-beliefvideos_nirs.snirf",
+   "subject": "12",
+   "why": [
+    "signal SD outlier (z=3.67)"
+   ]
+  },
+  {
+   "file": "sub-27/nirs/sub-27_task-beliefvideos_nirs.snirf",
+   "subject": "27",
+   "why": [
+    "low SCI (z=-5.06)"
+   ]
+  }
+ ],
+ "n_outlier_recordings": 3,
+ "outlier_subjects": [
+  {
+   "subject": "27",
+   "z_sci": -5.06,
+   "z_cardiac": 1.98
+  }
+ ],
+ "channel_stats_overall": {
+  "n_channels_total": 736,
+  "pct_channels_flat_gt50": 0.0,
+  "pct_channels_nan_gt50": 0.0,
+  "pct_channels_saturated_gt5": 0.0,
+  "sci_median_of_recordings": 0.849873,
+  "cardiac_frac_median_of_recordings": 0.0172631,
+  "note": "cardiac_frac = Welch power 0.8-1.8 Hz / power 0.01-min(fs/2,5) Hz per channel (None when fs <= 3.6 Hz); SCI = correlation of the two wavelengths band-passed 0.7-1.5 Hz per source-detector pair (raw/OD only)."
+ },
+ "layout_flags": [
+  "2 channel layouts; main layout in 59% of recordings; 14 recordings differ (14 with another channel count); 0 subjects have >1 layout",
+  "2 different channel-type mixes across recordings"
+ ],
+ "layout_verdict": "VARIES",
+ "plots": [
+  "channels_distribution.png",
+  "channels_quality.png",
+  "channels_sd_heatmap.png"
+ ]
+}

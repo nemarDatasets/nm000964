@@ -1,0 +1,19 @@
+# sourcedata of this private NEMAR copy
+
+## osf_r463t/: the original release, exactly as downloaded
+
+- Source: osf osf:r463t, DOI https://doi.org/10.17605/osf.io/r463t, URL https://osf.io/r463t/
+- Title (repository metadata): Longitudinal relation between neural sensitivity to theory of mind in infancy and explicit theory of mind reasoning in childhood
+- Retrieved: n/a by the fNIRS census downloader (files fetched from the repository API; the repository checksum of each file was checked at download where the repository publishes one).
+- Licence stated by the source: unknown (OSF licence not stated) (unknown); see LICENCE-source.txt.
+- Files: 176 of 234 original files (2,037,453,433 of 2,039,077,653 bytes), same relative paths as released. Archives are kept as released (not unpacked).
+- Checksums: osf_r463t/MANIFEST.tsv lists path, bytes, sha256 and md5 of every included file and the repository checksum (match / n/a when the repository publishes none). Repository checksum checks: {"repo_checksum_none": 234}.
+- Download receipts of our downloader (DONE, receipt.json, *.verified checksum files: 0 files) are not part of the release and are not included.
+
+## Privacy screen of the original files
+
+Every original file was screened (archives and office files member by member, HDF5/SNIRF and MAT strings, EDF headers, text). A file is left out when it holds a direct identifier: an e-mail address outside documentation files, a phone number, an identifier label (medical-record number, birth-date or patient-name labels), a filled person-name header field, a participant code that the BIDS conversion replaced by a pseudonym, an EDF patient field with a name or birth date, a camera photograph, or audio/video. Matched text is never recorded.
+- Left out: 58 files (1,624,220 bytes); reasons (files): {"media_av": 9, "forbidden_token": 49}. List: osf_r463t/EXCLUDED.tsv.
+- Dates and times: 16 included files contain date strings (acquisition dates/times as released by the authors). They are kept unchanged in sourcedata; the BIDS files of this copy carry no recording dates.
+- The BIDS validator does not read sourcedata/.
+

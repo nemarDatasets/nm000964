@@ -1,0 +1,59 @@
+path	bytes	reason_classes
+Code/Stimuli/Executive Function Tasks/EF tasks offline version eprime2/Arrows/chime.wav	441044	media_av
+Code/Stimuli/Executive Function Tasks/EF tasks offline version eprime2/Arrows/corkpop.wav	133144	media_av
+Code/Stimuli/Executive Function Tasks/EF tasks offline version eprime2/GoNoGo/chime.wav	7832	media_av
+Code/Stimuli/Executive Function Tasks/EF tasks offline version eprime2/GoNoGo/corkpop.wav	5048	media_av
+Code/Stimuli/Executive Function Tasks/EF tasks online version pavlovia/Arrows/resources/slidwhistle.wav	133144	media_av
+Code/Stimuli/Executive Function Tasks/EF tasks online version pavlovia/Arrows/resources/tone.wav	441044	media_av
+Code/Stimuli/Executive Function Tasks/EF tasks online version pavlovia/GoNoGo/resources/chime.wav	7832	media_av
+Code/Stimuli/Executive Function Tasks/EF tasks online version pavlovia/GoNoGo/resources/corkpop.wav	5048	media_av
+Code/Stimuli/Executive Function Tasks/EF tasks online version pavlovia/GoNoGo/resources/slidwhistle.wav	133144	media_av
+Data/Raw/Executive Function/Pavlovia Online/Arrows/iTOM22.csv	6000	forbidden_token
+Data/Raw/Executive Function/Pavlovia Online/Arrows/iTOM25.csv	5674	forbidden_token
+Data/Raw/Executive Function/Pavlovia Online/Arrows/iTOM26.csv	5678	forbidden_token
+Data/Raw/Executive Function/Pavlovia Online/Arrows/iTOM27.csv	5678	forbidden_token
+Data/Raw/Executive Function/Pavlovia Online/Arrows/iTOM28.csv	5720	forbidden_token
+Data/Raw/Executive Function/Pavlovia Online/Arrows/iTOMrep103.csv	5862	forbidden_token
+Data/Raw/Executive Function/Pavlovia Online/Arrows/iTOMrep106.csv	5858	forbidden_token
+Data/Raw/Executive Function/Pavlovia Online/Arrows/iTOMrep108.csv	5864	forbidden_token
+Data/Raw/Executive Function/Pavlovia Online/Arrows/iTOMrep110.csv	5922	forbidden_token
+Data/Raw/Executive Function/Pavlovia Online/Arrows/iTOMrep112.csv	5952	forbidden_token
+Data/Raw/Executive Function/Pavlovia Online/Arrows/iTOMrep113.csv	6181	forbidden_token
+Data/Raw/Executive Function/Pavlovia Online/Arrows/iTOMrep114.csv	5858	forbidden_token
+Data/Raw/Executive Function/Pavlovia Online/Arrows/iTOMrep118.csv	5629	forbidden_token
+Data/Raw/Executive Function/Pavlovia Online/Arrows/iTOMrep119.csv	5870	forbidden_token
+Data/Raw/Executive Function/Pavlovia Online/Arrows/iTOMrep121.csv	5859	forbidden_token
+Data/Raw/Executive Function/Pavlovia Online/Arrows/iTOMrep122.csv	5905	forbidden_token
+Data/Raw/Executive Function/Pavlovia Online/Arrows/iTOMrep128.csv	6003	forbidden_token
+Data/Raw/Executive Function/Pavlovia Online/Arrows/iTOMrep129.csv	5680	forbidden_token
+Data/Raw/Executive Function/Pavlovia Online/Arrows/iTOMrep132.csv	5862	forbidden_token
+Data/Raw/Executive Function/Pavlovia Online/Arrows/iTOMrep133.csv	5860	forbidden_token
+Data/Raw/Executive Function/Pavlovia Online/Arrows/iTOMrep136.csv	5998	forbidden_token
+Data/Raw/Executive Function/Pavlovia Online/Arrows/iTOMrep142.csv	5862	forbidden_token
+Data/Raw/Executive Function/Pavlovia Online/Arrows/iTOMrep143.csv	5858	forbidden_token
+Data/Raw/Executive Function/Pavlovia Online/Arrows/iTOMrep145.csv	5860	forbidden_token
+Data/Raw/Executive Function/Pavlovia Online/Arrows/iTOMrep146.csv	5862	forbidden_token
+Data/Raw/Executive Function/Pavlovia Online/GoNoGo/iTOM22.csv	6921	forbidden_token
+Data/Raw/Executive Function/Pavlovia Online/GoNoGo/iTOM25.csv	6915	forbidden_token
+Data/Raw/Executive Function/Pavlovia Online/GoNoGo/iTOM26.csv	6931	forbidden_token
+Data/Raw/Executive Function/Pavlovia Online/GoNoGo/iTOM27.csv	6917	forbidden_token
+Data/Raw/Executive Function/Pavlovia Online/GoNoGo/iTOM28.csv	6990	forbidden_token
+Data/Raw/Executive Function/Pavlovia Online/GoNoGo/iTOMrep103.csv	7191	forbidden_token
+Data/Raw/Executive Function/Pavlovia Online/GoNoGo/iTOMrep106.csv	7198	forbidden_token
+Data/Raw/Executive Function/Pavlovia Online/GoNoGo/iTOMrep108.csv	7192	forbidden_token
+Data/Raw/Executive Function/Pavlovia Online/GoNoGo/iTOMrep110.csv	7253	forbidden_token
+Data/Raw/Executive Function/Pavlovia Online/GoNoGo/iTOMrep112.csv	7140	forbidden_token
+Data/Raw/Executive Function/Pavlovia Online/GoNoGo/iTOMrep113.csv	7192	forbidden_token
+Data/Raw/Executive Function/Pavlovia Online/GoNoGo/iTOMrep114.csv	7183	forbidden_token
+Data/Raw/Executive Function/Pavlovia Online/GoNoGo/iTOMrep118.csv	6853	forbidden_token
+Data/Raw/Executive Function/Pavlovia Online/GoNoGo/iTOMrep119.csv	7187	forbidden_token
+Data/Raw/Executive Function/Pavlovia Online/GoNoGo/iTOMrep121.csv	7188	forbidden_token
+Data/Raw/Executive Function/Pavlovia Online/GoNoGo/iTOMrep122.csv	7333	forbidden_token
+Data/Raw/Executive Function/Pavlovia Online/GoNoGo/iTOMrep129.csv	6921	forbidden_token
+Data/Raw/Executive Function/Pavlovia Online/GoNoGo/iTOMrep132.csv	7201	forbidden_token
+Data/Raw/Executive Function/Pavlovia Online/GoNoGo/iTOMrep133.csv	7204	forbidden_token
+Data/Raw/Executive Function/Pavlovia Online/GoNoGo/iTOMrep136.csv	7188	forbidden_token
+Data/Raw/Executive Function/Pavlovia Online/GoNoGo/iTOMrep142.csv	7197	forbidden_token
+Data/Raw/Executive Function/Pavlovia Online/GoNoGo/iTOMrep143.csv	7196	forbidden_token
+Data/Raw/Executive Function/Pavlovia Online/GoNoGo/iTOMrep145.csv	6918	forbidden_token
+Data/Raw/Executive Function/Pavlovia Online/GoNoGo/iTOMrep146.csv	7176	forbidden_token

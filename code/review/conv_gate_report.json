@@ -1,0 +1,46 @@
+{
+ "id": "osf_r463t",
+ "cid": "osf:r463t",
+ "validator": {
+  "rc": 0,
+  "errors": 0,
+  "warnings": 919,
+  "codes": {
+   "warning:SIDECAR_KEY_RECOMMENDED": 612,
+   "warning:JSON_KEY_RECOMMENDED": 307
+  },
+  "schema": "1.2.7",
+  "validator": null
+ },
+ "roundtrip": {
+  "n": 34,
+  "ok": 34,
+  "data_exact": 34,
+  "n_times_ok": 34,
+  "time_equal": 34,
+  "mne_ok": 34
+ },
+ "events": {
+  "expected": 228,
+  "tsv": 228,
+  "src_stim_rows": 102,
+  "duplicate_rows": 0,
+  "placeholder_rows": 0,
+  "from_source_events_tsv": 0,
+  "onsets_beyond_recording": 0,
+  "onset_unparsable": 0
+ },
+ "warnings": [],
+ "privacy": {
+  "n_files": 211,
+  "findings": 0,
+  "kinds": {},
+  "tokens_checked": 74
+ },
+ "files": 211,
+ "bytes": 189554337,
+ "subjects": 34,
+ "hours": 5.65,
+ "verdict": "GATE_OK",
+ "reasons": []
+}

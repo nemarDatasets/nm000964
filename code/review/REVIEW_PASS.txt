@@ -1,0 +1,1 @@
+2026-11-06T15:44:24Z goal300 convert lane (wave2 H13) review=/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/goal300/convert/review/osf_r463t.md load=LOAD_OK (loadcheck/osf_r463t.json, Job g3w2-h13-r463t-lc3)
