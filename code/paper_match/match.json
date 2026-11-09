@@ -1,0 +1,166 @@
+{
+ "nm": "nm000964",
+ "written_utc": "2026-11-08T16:59:02Z",
+ "matched_against": {
+  "repo": "nemarDatasets/nm000964",
+  "branch": "main",
+  "sha": "846bd43c811eeae8f67fc0e0a32a16c906d2005d",
+  "commit_date": "2026-11-06T16:01:13+00:00",
+  "commit_subject": "1.0.1: add sourcedata/ (original release, 176 files), code/ (conversion code d23b519bff, review, gate), code/qc/ (units, channels)",
+  "cloned_utc": "2026-11-08T15:43:59Z",
+  "method": "fresh git clone --depth 1 --filter=blob:limit=2m of main (text files only), read-only"
+ },
+ "document": {
+  "k": 1,
+  "doi": "10.1016/j.cortex.2024.11.023",
+  "title": "Neural sensitivity to others' belief states in infancy predicts later theory of mind reasoning in childhood",
+  "source_kind": "open-access PDF (Unpaywall/OpenAlex location)",
+  "source_url": "https://osf.io/fv7p9/download",
+  "indexed_text": "text/nm000964__1.txt",
+  "kind": "paper",
+  "first_author": "Yiyu Liu",
+  "year": 2025,
+  "licence_of_this_copy": "unknown (OA location without licence)",
+  "plain_text": "text/nm000964.txt",
+  "meta": "text/nm000964.meta.json"
+ },
+ "association": {
+  "verdict": "confirmed",
+  "evidence": [
+   {
+    "what": "data statement",
+    "paper": "data and code at https://osf.io/r463t/",
+    "deposit": "ReferencesAndLinks doi:10.17605/osf.io/r463t, doi:10.1016/j.cortex.2024.11.023, doi:10.1523/JNEUROSCI.0264-17.2018",
+    "quote": "The data and code used to generate statistical test results reported in this manuscript are currently available at https://osf.io/r463t/.",
+    "location": "page 14",
+    "source": "https://osf.io/fv7p9/download [open-access PDF (Unpaywall/OpenAlex location); paper doi:10.1016/j.cortex.2024.11.023; page 14, paragraph 38 of text/nm000964__1.txt]"
+   },
+   {
+    "what": "N",
+    "paper": "34 of the original 50 infants followed up (33 after one outlier)",
+    "deposit": "34 sub-* folders (E1 14, E2 20)",
+    "quote": "Follow-up data on 34 of the original 50 fNIRS study participants were obtained.",
+    "location": "page 6",
+    "source": "https://osf.io/fv7p9/download [open-access PDF (Unpaywall/OpenAlex location); paper doi:10.1016/j.cortex.2024.11.023; page 6, paragraph 18 of text/nm000964__1.txt]"
+   },
+   {
+    "what": "task",
+    "paper": "infant videos: true belief, false belief, direct perception",
+    "deposit": "TaskName beliefvideos",
+    "quote": "Infants were presented with (A) true belief (B) false belief and (C) direct perception conditions while recording the TPJ response using fNIRS.",
+    "location": "page 10",
+    "source": "https://osf.io/fv7p9/download [open-access PDF (Unpaywall/OpenAlex location); paper doi:10.1016/j.cortex.2024.11.023; page 10, paragraph 28 of text/nm000964__1.txt]"
+   },
+   {
+    "what": "device",
+    "paper": "not described (refers to Hyde et al. 2018); Experiments 1 and 2",
+    "deposit": "TechEn CW6, 4 src, 20 det slots, 10-12 pairs, 690/830 nominal, 50 Hz",
+    "quote": "include the full pre-processed fNIRS data for all 34 participants used in our study (from Experiment 1 and Experiment 2 of the original Hyde et al., 2018 study)",
+    "location": "attached document Data/Raw/fNIRS/Homer2 results/readme.txt > readme.txt",
+    "source": "https://api.osf.io/v2/nodes/r463t/ [repository record (DataCite / repository API + attached release documents); paper doi:; attached document Data/Raw/fNIRS/Homer2 results/readme.txt > readme.txt, paragraph 3 of text/nm000964__9.txt]"
+   },
+   {
+    "what": "authors",
+    "paper": "Liu Y., ..., Hyde D.C. (University of Illinois)",
+    "deposit": "Authors: Yiyu Liu; Daniel C. Hyde"
+   },
+   {
+    "what": "dates",
+    "paper": "infant data from Hyde et al. 2018; follow-up several years later; published 2025",
+    "deposit": "Name 'Liu et al. 2025'"
+   }
+  ],
+  "note": "device facts would come from Hyde et al. 2018, which was not fetched"
+ },
+ "fields": [
+  {
+   "fact": "placement.regions",
+   "deposit": null,
+   "paper": {
+    "value": [
+     "right inferior parietal",
+     "right posterior temporal",
+     "left frontal (Experiment 2 only)"
+    ],
+    "quote": "their ongoing brain response was recorded using fNIRS from right inferior parietal, right posterior temporal, and in some cases (Experiment 2, Hyde et al., 2018), left frontal regions",
+    "location": "page 8",
+    "source": "https://osf.io/fv7p9/download [open-access PDF (Unpaywall/OpenAlex location); paper doi:10.1016/j.cortex.2024.11.023; page 8, paragraph 23 of text/nm000964__1.txt]"
+   },
+   "verdict": "fill",
+   "note": "analyses target the right TPJ"
+  },
+  {
+   "fact": "participants.n",
+   "deposit": {
+    "value": 34,
+    "file": "sub-* folders (34); participants.tsv rows 34"
+   },
+   "paper": {
+    "value": 34,
+    "quote": "Follow-up data on 34 of the original 50 fNIRS study participants were obtained. || include the full pre-processed fNIRS data for all 34 participants used in our study",
+    "location": "page 6 ; attached document Data/Raw/fNIRS/Homer2 results/readme.txt > readme.txt",
+    "source": "https://osf.io/fv7p9/download [open-access PDF (Unpaywall/OpenAlex location); paper doi:10.1016/j.cortex.2024.11.023; page 6, paragraph 18 of text/nm000964__1.txt] ; https://api.osf.io/v2/nodes/r463t/ [repository record (DataCite / repository API + attached release documents); paper doi:; attached document Data/Raw/fNIRS/Homer2 results/readme.txt > readme.txt, paragraph 3 of text/nm000964__9.txt]"
+   },
+   "verdict": "agree",
+   "note": "34 of 50 infants from Hyde et al. 2018 (Experiments 1 and 2); 33 analysed after excluding one outlier"
+  },
+  {
+   "fact": "participants.population",
+   "deposit": null,
+   "paper": {
+    "value": "infants (followed up in childhood)",
+    "quote": "This study involved a new, opportunistic longitudinal follow-up with participants from a previously published infant fNIRS study (Hyde et al., 2018).",
+    "location": "page 6",
+    "source": "https://osf.io/fv7p9/download [open-access PDF (Unpaywall/OpenAlex location); paper doi:10.1016/j.cortex.2024.11.023; page 6, paragraph 18 of text/nm000964__1.txt]"
+   },
+   "verdict": "fill"
+  }
+ ],
+ "ethics": {
+  "committee": {
+   "value": "University of Illinois Office for Protection of Human Subjects",
+   "quote": "During all phases, the study was conducted with approval of the University of Illinois Office for Protection of Human Subjects.",
+   "location": "page 6",
+   "source": "https://osf.io/fv7p9/download [open-access PDF (Unpaywall/OpenAlex location); paper doi:10.1016/j.cortex.2024.11.023; page 6, paragraph 18 of text/nm000964__1.txt]"
+  },
+  "protocol_number": null,
+  "consent": {
+   "value": "written informed consent from a parent or guardian at both timepoints",
+   "quote": "Written informed consent was obtained from a parent or guardian of all children before data collection at both timepoints.",
+   "location": "page 6",
+   "source": "https://osf.io/fv7p9/download [open-access PDF (Unpaywall/OpenAlex location); paper doi:10.1016/j.cortex.2024.11.023; page 6, paragraph 18 of text/nm000964__1.txt]"
+  },
+  "deposit_readme_lines": [
+   {
+    "line": 25,
+    "text": "- Converted: one Homer .nirs file per infant (the _1 file: raw intensities d, time t, probe SD) plus the stimulus marks of all of that infant's run files (events.tsv). Not converted: the other run files (same d, see Events), the .nirs aux channels (8 analog rows), procResult/procInput/userdata/tIncMan (Homer2 processing state), Homer2 results/groupResultsE1n.mat and groupResultsE2nn.mat (block-ave"
+   },
+   {
+    "line": 76,
+    "text": "- access: public OSF project; the paper's data statement (Liu et al. 2025): 'The data and code used to generate statistical test results reported in this manuscript are currently available at https://osf.io/r463t/. Stimulus videos for the infant fNIRS portion will not be made publicly available because the people in the videos did not consent to public posting.'."
+   }
+  ]
+ },
+ "name_check": {
+  "name": "Infant fNIRS over temporal-parietal and frontal cortex during false- and true-belief videos (Liu et al. 2025)",
+  "parsed": {
+   "surname": "Liu",
+   "year": 2025
+  },
+  "document_first_author": "Yiyu Liu",
+  "document_year": 2025,
+  "mismatches": []
+ },
+ "_paperenrich": {
+  "written_by": "paperenrich writer lane (subagent 9150a19c)",
+  "screen": "fnirs_bids.enrich.screen_generated (dataset forbidden tokens)",
+  "withheld_paths": [],
+  "copy_licence": "unknown (OA location without licence)",
+  "quotes": "short (copy licence does not allow redistribution)",
+  "NIRSPlacementScheme_rule": {
+   "class": "none",
+   "why": "no placement facts"
+  },
+  "cap_rule": "no holder fact"
+ }
+}

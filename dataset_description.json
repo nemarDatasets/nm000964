@@ -27,5 +27,8 @@
       "URL": "https://osf.io/r463t/"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1016/j.cortex.2024.11.023)."
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1016/j.cortex.2024.11.023).",
+  "EthicsApprovals": [
+    "During all phases, the study was conducted with approval of the University of Illinois Office for Protection of Human Subjects."
+  ]
 }

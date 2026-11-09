@@ -1,0 +1,16 @@
+# Paper/report match of this deposit
+
+- Paper: Yiyu Liu (first author) (2025). Neural sensitivity to others' belief states in infancy predicts later theory of mind reasoning in childhood. Cortex. https://doi.org/10.1016/j.cortex.2024.11.023
+- Association: confirmed (data statement: data and code at https://osf.io/r463t/ / deposit ReferencesAndLinks doi:10.17605/osf.io/r463t, doi:10.1016/j.cortex.2024.11.023, doi:10.1523/JNE [...]; N: 34 of the original 50 infants followed up (33 after one outlier) / deposit 34 sub-* folders (E1 14, E2 20); task: infant videos: true belief, false belief, direct perception / deposit TaskName beliefvideos; device: not described (refers to Hyde et al. 2018); Experiments 1 and 2 / deposit TechEn CW6, 4 src, 20 det slots, 10-12 pairs, 690/830 nominal, 50 Hz; authors: Liu Y., ..., Hyde D.C. (University of Illinois) / deposit Authors: Yiyu Liu; Daniel C. Hyde).
+- Match made by the facts lane against commit 846bd43c811eeae8f67fc0e0a32a16c906d2005d; written into the deposit by the paperenrich writer lane (subagent 9150a19c).
+- Licence of the copy used: unknown (OA location without licence) (no redistribution: quotes cut to 200 characters).
+- Quotes are verbatim from the paper/report; quotes that the privacy screen flags are withheld (source/page kept).
+- Verdicts: agree = same value; fill = stated by the paper/report, missing in the deposit; disagree = different value (the data are kept; see README Known issues).
+
+| fact | deposit value | paper value | verdict | quote | source/page |
+| --- | --- | --- | --- | --- | --- |
+| placement.regions | not stated | right inferior parietal, right posterior temporal, left frontal (Experiment 2 only) | fill (note: analyses target the right TPJ) | "their ongoing brain response was recorded using fNIRS from right inferior parietal, right posterior temporal, and in some cases (Experiment 2, Hyde et al., 2018), left frontal regions" | doi:10.1016/j.cortex.2024.11.023, page 8, paragraph 23 |
+| participants.n | 34 | 34 | agree (note: 34 of 50 infants from Hyde et al. 2018 (Experiments 1 and 2); 33 analysed after excluding one outlier) | "Follow-up data on 34 of the original 50 fNIRS study participants were obtained. \|\| include the full pre-processed fNIRS data for all 34 participants used in our study" | doi:10.1016/j.cortex.2024.11.023, page 6 ; attached document Data/Raw/fNIRS/Homer2 results/readme.txt > readme.txt, paragraph 18 |
+| participants.population | not stated | infants (followed up in childhood) | fill | "This study involved a new, opportunistic longitudinal follow-up with participants from a previously published infant fNIRS study (Hyde et al., 2018)." | doi:10.1016/j.cortex.2024.11.023, page 6, paragraph 18 |
+| ethics (committee; protocol) | n/a | University of Illinois Office for Protection of Human Subjects | stated | "During all phases, the study was conducted with approval of the University of Illinois Office for Protection of Human Subjects." | doi:10.1016/j.cortex.2024.11.023, page 6, paragraph 18 |
+| ethics (consent) | n/a | written informed consent from a parent or guardian at both timepoints | stated | "Written informed consent was obtained from a parent or guardian of all children before data collection at both timepoints." | doi:10.1016/j.cortex.2024.11.023, page 6, paragraph 18 |

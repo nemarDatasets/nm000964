@@ -33,6 +33,31 @@
       "confidence": "stated",
       "source": "release Code/Data processing and Analysis/fNIRS data processing Matlab code/fNIRS_analysis_cortex.m (condition index order of Homer2 dcAvg = CondNames '1','2','3'); run-per-file structure: Hyde et al. 2018 Data processing; marks read in Job g3w2-h13-r463t-insp2 (76 files, 228 marks, 76 per condition)",
       "quote": "finalextract_DP(:,2)=subchandata(:,3,3)-subchandata(:,3,1); ... xlswrite(\"finalextractFB_DP.xlsx\" ...); subchandata(:,3,3)-subchandata(:,3,2) -> finalextractFB_TB; subchandata(:,3,1)-subchandata(:,3,2) -> finalextractDP_TB; Hyde 2018: 'each run of the experiment was isolated from the continuous data and processed as a separate file'"
+    },
+    "placement.regions": {
+      "value": [
+        "right inferior parietal",
+        "right posterior temporal",
+        "left frontal (Experiment 2 only)"
+      ],
+      "confidence": "paper",
+      "source": "paper doi:10.1016/j.cortex.2024.11.023, page 8, paragraph 23 (paper/report match 2026-11-08)",
+      "quote": "their ongoing brain response was recorded using fNIRS from right inferior parietal, right posterior temporal, and in some cases (Experiment 2, Hyde et al., 2018), left frontal regions",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit (analyses target the right TPJ)"
+    },
+    "participants.n": {
+      "value": 34,
+      "confidence": "paper",
+      "source": "paper doi:10.1016/j.cortex.2024.11.023, page 6 ; attached document Data/Raw/fNIRS/Homer2 results/readme.txt > readme.txt, paragraph 18 (paper/report match 2026-11-08)",
+      "quote": "Follow-up data on 34 of the original 50 fNIRS study participants were obtained. || include the full pre-processed fNIRS data for all 34 participants used in our study",
+      "note": "paper/report match verdict agree: the deposited data agree (34 of 50 infants from Hyde et al. 2018 (Experiments 1 and 2); 33 analysed after excluding one outlier)"
+    },
+    "participants.population": {
+      "value": "infants (followed up in childhood)",
+      "confidence": "paper",
+      "source": "paper doi:10.1016/j.cortex.2024.11.023, page 6, paragraph 18 (paper/report match 2026-11-08)",
+      "quote": "This study involved a new, opportunistic longitudinal follow-up with participants from a previously published infant fNIRS study (Hyde et al., 2018).",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
     }
   },
   "confidence_classes": {
