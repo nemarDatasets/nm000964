@@ -1,0 +1,31 @@
+{
+ "base": "9da82992dd10324a27538a20da85e4a849655dad",
+ "rule": "missing values only; values already in the deposit are never changed; disagreements are counted only",
+ "wave_a_funding": {
+  "fetched": [
+   {
+    "doi": "10.1016/j.cortex.2024.11.023",
+    "http": 200,
+    "kind": "crossref",
+    "role": "paper",
+    "sha256": "522096e03b7170f6fb7401b910c52058c160f2b2b46b144580609e1b82e5a1a8",
+    "utc": "2026-11-09T17:30:59Z"
+   }
+  ],
+  "n": 1,
+  "sources": [
+   "crossref:10.1016/j.cortex.2024.11.023 (paper record, association confirmed)"
+  ],
+  "status": "added"
+ },
+ "wave_b": {
+  "files": [],
+  "source": "the SNIRF file next to each channels.tsv: /nirs/data1 measurementList dataUnit (units, copied only when it is one of A, M, M*cm, M*m, M*mm, V, W, mA, mM, mM*cm, mM*m, mM*mm, mV, mW, mmol/L, mmol/l, mol/L, mol/l, nA, nM, nV, nW, pA, uA, uM, uM*cm, uM*m, uM*mm, uV, uW, umol/L, umol/l) and /nirs/probe/wavelengths[wavelengthIndex] (wavelength_nominal, wavelength-typed rows only)",
+  "totals": {
+   "map_names-exact": 34,
+   "rows_mapped": 736,
+   "units_na": 736
+  }
+ },
+ "written_by": "fnirs_bids.track2 build-ab (private NEMAR enrichment, Track 2 waves A+B)"
+}
