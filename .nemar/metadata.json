@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Infant fNIRS over temporal-parietal and frontal cortex during false- and true-belief videos (Liu et al. 2025)",
-  "description": "Raw continuous-wave fNIRS recordings from 34 infants (about 6-9 months old) collected over the right temporal-parietal junction and frontal cortex while they watched false-belief, true-belief and direct-perception videos. The data come from Experiments 1 and 2 of Hyde et al. (2018) and were reused in a longitudinal study relating infant neural sensitivity to others' beliefs with later childhood theory of mind reasoning. This copy is converted to BIDS-NIRS (SNIRF), with one continuous recording per infant and stimulus events merged across runs.",
-  "methods_description": "Data were recorded with a TechEn CW6 continuous-wave system (690 and 830 nm, 50 Hz) using a custom 12-channel probe over the right hemisphere (6 temporal-parietal and 6 frontal channels). Each infant has one continuous recording of about 5-15 minutes while watching false-belief, true-belief and direct-perception videos. Homer .nirs raw intensity files were converted to SNIRF without filtering or resampling.",
+  "description": "Raw continuous-wave fNIRS recordings from 34 infants (about 6-9 months old) who watched false-belief, true-belief and direct-perception videos. Signals were recorded over right temporal-parietal and frontal cortex to probe neural sensitivity to others' belief states. The data come from Experiments 1 and 2 of Hyde et al. (2018) and were reanalysed in Liu et al. (2025), which linked infant neural responses to later theory of mind reasoning in childhood.",
+  "methods_description": "Recordings used a TechEn CW6 continuous-wave system (690 and 830 nm, 50 Hz) with a custom 12-channel probe over the right hemisphere (6 temporal-parietal and 6 frontal channels). Each infant has one continuous recording of about 5-15 minutes, with stimulus marks for direct-perception, true-belief and false-belief trials. The files were converted from Homer .nirs format to SNIRF/BIDS-NIRS without filtering or resampling.",
   "license": "unknown",
   "dataset_type": "raw",
   "authors": {
@@ -31,14 +31,7 @@
       "term": "temporal-parietal junction"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "Theory of Mind",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D056345"
+      "term": "Near-Infrared Spectroscopy"
     }
   ],
   "related_identifiers": [
@@ -103,5 +96,11 @@
     ".xlsx",
     ".xml"
   ],
-  "source_hash": "43d9eb6f3d619dd82732017a69e915bf38b507613aef148b7fc69ff3e672b355"
+  "funding_references": [
+    {
+      "funder_name": "National Institute of Child Health and Human Development",
+      "award_number": "R03HD100958"
+    }
+  ],
+  "source_hash": "5124edab1dc1e8e38b9321d0e8263f24458a776468c6c1180c85fafe5c1c449c"
 }
