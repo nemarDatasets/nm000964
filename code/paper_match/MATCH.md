@@ -2,7 +2,7 @@
 
 - Paper: Yiyu Liu (first author) (2025). Neural sensitivity to others' belief states in infancy predicts later theory of mind reasoning in childhood. Cortex. https://doi.org/10.1016/j.cortex.2024.11.023
 - Association: confirmed (data statement: data and code at https://osf.io/r463t/ / deposit ReferencesAndLinks doi:10.17605/osf.io/r463t, doi:10.1016/j.cortex.2024.11.023, doi:10.1523/JNE [...]; N: 34 of the original 50 infants followed up (33 after one outlier) / deposit 34 sub-* folders (E1 14, E2 20); task: infant videos: true belief, false belief, direct perception / deposit TaskName beliefvideos; device: not described (refers to Hyde et al. 2018); Experiments 1 and 2 / deposit TechEn CW6, 4 src, 20 det slots, 10-12 pairs, 690/830 nominal, 50 Hz; authors: Liu Y., ..., Hyde D.C. (University of Illinois) / deposit Authors: Yiyu Liu; Daniel C. Hyde).
-- Match made by the facts lane against commit 846bd43c811eeae8f67fc0e0a32a16c906d2005d; written into the deposit by the paperenrich writer lane (subagent 9150a19c).
+- Checked against commit 846bd43c811e of this dataset.
 - Licence of the copy used: unknown (OA location without licence) (no redistribution: quotes cut to 200 characters).
 - Quotes are verbatim from the paper/report; quotes that the privacy screen flags are withheld (source/page kept).
 - Verdicts: agree = same value; fill = stated by the paper/report, missing in the deposit; disagree = different value (the data are kept; see README Known issues).
