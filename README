@@ -1,4 +1,6 @@
-# Infant fNIRS over temporal-parietal and frontal cortex during false- and true-belief videos (Liu et al. 2025)
+# fNIRS of temporoparietal and frontal responses to false- and true-belief videos in infants (Liu et al. 2025)
+
+[![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1016%2Fj.cortex.2024.11.023-blue)](https://doi.org/10.1016/j.cortex.2024.11.023)
 
 Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 

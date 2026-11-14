@@ -1,5 +1,5 @@
 {
-  "Name": "Infant fNIRS over temporal-parietal and frontal cortex during false- and true-belief videos (Liu et al. 2025)",
+  "Name": "fNIRS of temporoparietal and frontal responses to false- and true-belief videos in infants (Liu et al. 2025)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "unknown",
@@ -17,7 +17,7 @@
     {
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
       "Version": "d23b519bff",
-      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "CodeURL": "https://github.com/nemarDatasets/nm000964/tree/main/code",
       "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
     }
   ],
