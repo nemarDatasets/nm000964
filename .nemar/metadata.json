@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Infant fNIRS over temporal-parietal and frontal cortex during false- and true-belief videos (Liu et al. 2025)",
-  "description": "Raw continuous-wave fNIRS recordings from 34 infants (about 6-9 months old) who watched false-belief, true-belief and direct-perception videos. Signals were recorded over right temporal-parietal and frontal cortex to probe neural sensitivity to others' belief states. The data come from Experiments 1 and 2 of Hyde et al. (2018) and were reanalysed in Liu et al. (2025), which linked infant neural responses to later theory of mind reasoning in childhood.",
-  "methods_description": "Recordings used a TechEn CW6 continuous-wave system (690 and 830 nm, 50 Hz) with a custom 12-channel probe over the right hemisphere (6 temporal-parietal and 6 frontal channels). Each infant has one continuous recording of about 5-15 minutes, with stimulus marks for direct-perception, true-belief and false-belief trials. The files were converted from Homer .nirs format to SNIRF/BIDS-NIRS without filtering or resampling.",
+  "title": "fNIRS of temporoparietal and frontal responses to false- and true-belief videos in infants (Liu et al. 2025)",
+  "description": "Raw continuous-wave fNIRS recordings from 34 infants (about 6-9 months) who watched false-belief, true-belief and direct-perception videos. Signals were recorded over the right temporal-parietal junction and frontal regions with a TechEn CW6 system at two wavelengths (690 and 830 nm). The data come from Experiments 1 and 2 of Hyde et al. (2018) and were used to examine whether infant neural sensitivity to others' belief states predicts later theory of mind reasoning in childhood. This copy is converted to BIDS-NIRS (SNIRF).",
+  "methods_description": "Infants were recorded with a TechEn CW6 continuous-wave fNIRS system (690 and 830 nm, 50 Hz) using a custom 12-channel probe over the right temporal-parietal and frontal regions. Each infant has one continuous recording of about 5-15 minutes while watching false-belief, true-belief and direct-perception videos. Homer .nirs files were converted to SNIRF without filtering or resampling.",
   "license": "unknown",
   "dataset_type": "raw",
   "authors": {
@@ -19,19 +19,19 @@
       "term": "fNIRS"
     },
     {
+      "term": "theory of mind"
+    },
+    {
       "term": "infant"
     },
     {
-      "term": "theory of mind"
+      "term": "temporoparietal junction"
     },
     {
       "term": "false belief"
     },
     {
-      "term": "temporal-parietal junction"
-    },
-    {
-      "term": "Near-Infrared Spectroscopy"
+      "term": "near-infrared spectroscopy"
     }
   ],
   "related_identifiers": [
@@ -59,6 +59,12 @@
       "identifier": "https://nemar.org/dataset/nm000964",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    }
+  ],
+  "funding_references": [
+    {
+      "funder_name": "National Institute of Child Health and Human Development",
+      "award_number": "R03HD100958"
     }
   ],
   "resource_type_general": "Dataset",
@@ -96,11 +102,5 @@
     ".xlsx",
     ".xml"
   ],
-  "funding_references": [
-    {
-      "funder_name": "National Institute of Child Health and Human Development",
-      "award_number": "R03HD100958"
-    }
-  ],
-  "source_hash": "5124edab1dc1e8e38b9321d0e8263f24458a776468c6c1180c85fafe5c1c449c"
+  "source_hash": "baf40674672ffed8f77308e1c4cf684a62661758a50349353f3b6aaf8a7b874d"
 }
