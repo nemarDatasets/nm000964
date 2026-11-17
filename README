@@ -40,7 +40,6 @@ OSF project 'Longitudinal relation between neural sensitivity to theory of mind 
 - Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
 - 34 of 34 converted files open with mne.io.read_raw_snirf (MNE-Python).
-- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
 - Notes from the readers: Homer .nirs MATLAB v5; aux channels in the source (.nirs aux) are not converted; events.tsv = the stimulus marks of all run files of this infant merged (one continuous recording; each release file <code>_<run>.nirs marks the three test trials of one run); trial_type from the release analysis code (s column 1 = DP, 2 = TB, 3 = FB); procResult (processed output) in the source is not converted.
 
 ## Data provenance
