@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS of temporoparietal and frontal responses to false- and true-belief videos in infants (Liu et al. 2025)",
-  "description": "Raw continuous-wave fNIRS recordings from 34 infants (about 6-9 months) who watched false-belief, true-belief and direct-perception videos. Signals were recorded over the right temporal-parietal junction and frontal regions with a TechEn CW6 system at two wavelengths (690 and 830 nm). The data come from Experiments 1 and 2 of Hyde et al. (2018) and were used to examine whether infant neural sensitivity to others' belief states predicts later theory of mind reasoning in childhood. This copy is converted to BIDS-NIRS (SNIRF).",
-  "methods_description": "Infants were recorded with a TechEn CW6 continuous-wave fNIRS system (690 and 830 nm, 50 Hz) using a custom 12-channel probe over the right temporal-parietal and frontal regions. Each infant has one continuous recording of about 5-15 minutes while watching false-belief, true-belief and direct-perception videos. Homer .nirs files were converted to SNIRF without filtering or resampling.",
+  "description": "Raw continuous-wave fNIRS recordings from 34 infants (about 6-9 months) who watched false-belief, true-belief and direct-perception videos. Signals were recorded over right temporal-parietal and frontal regions with a TechEn CW6 system (690 and 830 nm, 50 Hz). The data come from Experiments 1 and 2 of Hyde et al. 2018 and were used by Liu et al. 2025 to test whether infant neural sensitivity to others' belief states predicts later theory of mind reasoning in childhood. This is a BIDS-NIRS (SNIRF) conversion of the public OSF release.",
+  "methods_description": "Infants were recorded with a TechEn CW6 continuous-wave fNIRS system (four 690 nm and four 830 nm sources) at 50 Hz. A custom 12-channel probe covered the right hemisphere, with 6 temporal-parietal and 6 frontal channels. Each infant has one continuous recording of about 5-15 minutes, with three test trials per run. Homer .nirs files were converted to SNIRF 1.1 without filtering or resampling.",
   "license": "unknown",
   "dataset_type": "raw",
   "authors": {
@@ -43,7 +43,7 @@
     {
       "identifier": "10.1016/j.cortex.2024.11.023",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "10.1523/JNEUROSCI.0264-17.2018",
@@ -102,5 +102,5 @@
     ".xlsx",
     ".xml"
   ],
-  "source_hash": "baf40674672ffed8f77308e1c4cf684a62661758a50349353f3b6aaf8a7b874d"
+  "source_hash": "d0e780b8ceac1cde968cbec52aba5f68e752775f678ba8c9f3b541f6a8925289"
 }
