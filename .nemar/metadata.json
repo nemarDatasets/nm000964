@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS of temporoparietal and frontal responses to false- and true-belief videos in infants (Liu et al. 2025)",
-  "description": "Raw continuous-wave fNIRS recordings from 34 infants (about 6-9 months) who watched false-belief, true-belief and direct-perception videos. Data were collected over the right temporal-parietal junction and frontal regions with a TechEn CW6 system (690 and 830 nm, 50 Hz). They come from Experiments 1 and 2 of Hyde et al. 2018 and were used to relate infant neural sensitivity to others' beliefs to later theory of mind reasoning in childhood. This copy is converted to BIDS-NIRS (SNIRF).",
-  "methods_description": "Infant fNIRS was recorded with a TechEn CW6 continuous-wave system (690 and 830 nm, 50 Hz) using a custom 12-channel probe over the right temporal-parietal and frontal regions. Each infant had one continuous recording of about 5-15 minutes while watching false-belief, true-belief and direct-perception videos. Homer .nirs files were converted to SNIRF with stimulus marks written to events.tsv.",
+  "description": "Raw continuous-wave fNIRS recordings from 34 infants (about 6-9 months old) who watched false-belief, true-belief and direct-perception videos. Data were collected over right temporal-parietal and frontal regions with a TechEn CW6 system (690 and 830 nm, 50 Hz). The recordings come from two experiments of an earlier infant theory-of-mind study and were reused in a longitudinal analysis linking infant neural sensitivity to others' beliefs with later childhood theory of mind reasoning. The data are converted to BIDS-NIRS (SNIRF).",
+  "methods_description": "Infants were recorded with a TechEn CW6 continuous-wave fNIRS system (four 690 nm and four 830 nm sources, four detectors, custom 12-channel probe over the right temporal-parietal and frontal regions) at 50 Hz. Each infant has one continuous recording of about 5-15 min while watching false-belief, true-belief and direct-perception videos. Homer .nirs files were converted to SNIRF without filtering or resampling.",
   "license": "unknown",
   "dataset_type": "raw",
   "authors": {
@@ -19,19 +19,19 @@
       "term": "fNIRS"
     },
     {
+      "term": "infant"
+    },
+    {
       "term": "theory of mind"
-    },
-    {
-      "term": "infants"
-    },
-    {
-      "term": "temporoparietal junction"
     },
     {
       "term": "false belief"
     },
     {
-      "term": "near-infrared spectroscopy"
+      "term": "temporoparietal junction"
+    },
+    {
+      "term": "Near-Infrared Spectroscopy"
     }
   ],
   "related_identifiers": [
@@ -97,5 +97,5 @@
     ".xml",
     ".yml"
   ],
-  "source_hash": "f7726e04922cda3244890840d4328a765d97d56f11f09e572d22adb04d6a601e"
+  "source_hash": "3ca81bd294206a2fa1a28be5e8941e3fdf7d9b604054c652033cae33c572c01b"
 }
