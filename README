@@ -1,12 +1,17 @@
-# fNIRS of temporoparietal and frontal responses to false- and true-belief videos in infants (Liu et al. 2025)
+# Longitudinal relation between neural sensitivity to theory of mind in infancy and explicit theory of mind reasoning in childhood
 
 [![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1016%2Fj.cortex.2024.11.023-blue)](https://doi.org/10.1016/j.cortex.2024.11.023)
 
-Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+NEMAR BIDS deposit converted from the public source release to BIDS-NIRS (BIDS 1.10, SNIRF) without signal changes. Please cite the original release (see Citation).
 
 ## Description (from the source, reviewed)
 
 OSF project 'Longitudinal relation between neural sensitivity to theory of mind in infancy and explicit theory of mind reasoning in childhood' (osf.io/r463t; Yiyu Liu, Daniel C. Hyde; the OSF description field is empty), data of Liu, Moss, Ting and Hyde 2025 (Cortex 184:96-105). Raw infant fNIRS of 34 infants (about 6-9 months) from Experiments 1 (14) and 2 (20) of Hyde et al. 2018 (J Neurosci 38:4264, doi:10.1523/JNEUROSCI.0264-17.2018), recorded with a TechEn CW6 (690 and 830 nm, 50 Hz) over the right temporal-parietal junction (and frontal regions) while they watched false-belief, true-belief and direct-perception videos. One continuous recording per infant, about 5-15 min.
+
+
+## Citation and contact
+
+Yiyu Liu, Daniel C. Hyde. "Longitudinal relation between neural sensitivity to theory of mind in infancy and explicit theory of mind reasoning in childhood". https://osf.io/r463t/. This deposit is a signal-identical BIDS conversion of that release.
 
 ## Source
 
@@ -18,6 +23,17 @@ OSF project 'Longitudinal relation between neural sensitivity to theory of mind 
 - Publication year: 2023
 - Licence stated by the source: unknown (no licence stated; private copy, not for redistribution)
 - Associated paper: doi:10.1016/j.cortex.2024.11.023 (Neural sensitivity to others' belief states in infancy predicts later theory of mind reasoning in childhood) [dataset config (reviewed)]
+
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: unknown. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (confirmation was requested from the author and is pending).
+- Ethics approvals recorded in dataset_description.json: During all phases, the study was conducted with approval of the University of Illinois Office for Protection of Human Subjects..
+
+
+## At a glance
+
+- 34 participant(s); 34 SNIRF recording(s); task(s): beliefvideos; device (sidecar): TechEn CW6; sampling 50.0 Hz (conversion is signal-identical; details in Conversion below).
 
 ## Contents of this copy
 

@@ -1,3 +1,13 @@
+1.0.11 2026-12-02
+  - Enrichment: Name 'fNIRS of temporoparietal and frontal responses to false- and true-belief videos in infants (Liu et al. 2025)' -> author title.
+  - Enrichment: deprivate README.
+  - Enrichment: deprivate GeneratedBy.
+  - Enrichment: SourceDatasets DOI bare.
+  - Enrichment: README citation section.
+  - Enrichment: README licence/ethics status.
+  - Enrichment: README at-a-glance.
+  - Version in dataset_description.json set to 1.0.11 (was 1.0.10).
+
 1.0.10 2026-11-30
   - README and sourcedata/README: sourcedata/ is described as the release files as downloaded except for the de-identification edits recorded in CHANGES (it said 'exactly as downloaded').
   - README: the mapping from source codes to BIDS labels is stated to be in sourcedata/subject_map.tsv (it said the mapping was not included).
