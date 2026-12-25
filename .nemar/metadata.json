@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Longitudinal relation between neural sensitivity to theory of mind in infancy and explicit theory of mind reasoning in childhood",
-  "description": "Raw infant functional near-infrared spectroscopy (fNIRS) recordings from 34 infants, aged about 6-9 months, who watched false-belief, true-belief and direct-perception videos. Data were recorded with a TechEn CW6 continuous-wave system over the right temporal-parietal junction and frontal regions. The recordings support a longitudinal analysis linking infant neural sensitivity to others' belief states with explicit theory of mind reasoning in childhood. They come from two experiments in an earlier infant study and are converted to BIDS-NIRS (SNIRF) without signal changes.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a TechEn CW6 system at 50 Hz, using 690 and 830 nm wavelengths and a custom 12-channel probe over the right temporal-parietal and frontal regions. Each infant contributed one continuous recording of about 5-15 minutes while watching false-belief, true-belief and direct-perception videos. Homer .nirs files were converted to SNIRF.",
+  "description": "Raw infant functional near-infrared spectroscopy (fNIRS) recordings from 34 infants (about 6-9 months) who watched false-belief, true-belief and direct-perception videos. Recordings were made with a TechEn CW6 system over the right temporal-parietal junction and frontal regions. The infants were later followed up in childhood to relate early neural sensitivity to others' belief states to explicit theory of mind reasoning. The data are a BIDS-NIRS (SNIRF) conversion of the OSF release.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a TechEn CW6 system (690 and 830 nm, 50 Hz) over the right temporal-parietal junction and frontal regions. Each infant has one continuous recording of about 5-15 min during a belief-video task with false-belief, true-belief and direct-perception trials. Homer .nirs files were converted to SNIRF without changes to the signal.",
   "license": "unknown",
   "dataset_type": "raw",
   "authors": {
@@ -32,6 +32,11 @@
     },
     {
       "term": "longitudinal study"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -76,26 +81,14 @@
     "2.07 GB (190 files)"
   ],
   "formats": [
-    ".Rmd",
-    ".cfg",
-    ".csv",
-    ".ebs2",
-    ".es2",
-    ".html",
-    ".js",
     ".json",
-    ".m",
-    ".mat",
     ".md",
-    ".nirs",
     ".py",
     ".sh",
     ".snirf",
     ".tsv",
     ".txt",
-    ".wndpos",
-    ".xml",
     ".yml"
   ],
-  "source_hash": "0c0c4d8e1f3b97e3df1f0127c0a8a6f15955705687eebcced6c5649e8b293ad5"
+  "source_hash": "51e90581f8c03ababab2885a4cf82a5f8a2759ab4505ca13cdd85ee2f6126ed6"
 }
