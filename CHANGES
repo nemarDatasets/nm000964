@@ -1,4 +1,5 @@
 1.0.11 2026-12-02
+  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Enrichment: Name 'fNIRS of temporoparietal and frontal responses to false- and true-belief videos in infants (Liu et al. 2025)' -> author title.
   - Enrichment: deprivate README.
   - Enrichment: deprivate GeneratedBy.

@@ -1,5 +1,7 @@
 # Longitudinal relation between neural sensitivity to theory of mind in infancy and explicit theory of mind reasoning in childhood
 
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+
 [![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1016%2Fj.cortex.2024.11.023-blue)](https://doi.org/10.1016/j.cortex.2024.11.023)
 
 NEMAR BIDS deposit converted from the public source release to BIDS-NIRS (BIDS 1.10, SNIRF) without signal changes. Please cite the original release (see Citation).
