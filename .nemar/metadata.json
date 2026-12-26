@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Longitudinal relation between neural sensitivity to theory of mind in infancy and explicit theory of mind reasoning in childhood",
-  "description": "Raw infant functional near-infrared spectroscopy (fNIRS) recordings from 34 infants (about 6-9 months) who watched false-belief, true-belief and direct-perception videos. Recordings were made with a TechEn CW6 system over the right temporal-parietal junction and frontal regions. The infants were later followed up in childhood to relate early neural sensitivity to others' belief states to explicit theory of mind reasoning. The data are a BIDS-NIRS (SNIRF) conversion of the OSF release.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a TechEn CW6 system (690 and 830 nm, 50 Hz) over the right temporal-parietal junction and frontal regions. Each infant has one continuous recording of about 5-15 min during a belief-video task with false-belief, true-belief and direct-perception trials. Homer .nirs files were converted to SNIRF without changes to the signal.",
+  "description": "Raw infant functional near-infrared spectroscopy (fNIRS) recordings from 34 infants (about 6-9 months) who watched false-belief, true-belief and direct-perception videos. Data were collected over the right temporal-parietal junction and frontal regions, and are linked to later explicit theory of mind reasoning measured in childhood follow-up. The dataset supports analysis of whether infant neural sensitivity to others' belief states predicts later theory of mind. It is a BIDS-NIRS (SNIRF) conversion of the OSF release.",
+  "methods_description": "Recordings used a TechEn CW6 continuous-wave fNIRS system (690 and 830 nm, 50 Hz) over the right temporal-parietal junction and frontal regions. One continuous recording of about 5-15 minutes was made per infant while they watched false-belief, true-belief and direct-perception videos. Homer .nirs files were converted to SNIRF without signal changes.",
   "license": "unknown",
   "dataset_type": "raw",
   "authors": {
@@ -31,11 +31,12 @@
       "term": "false belief"
     },
     {
-      "term": "longitudinal study"
+      "term": "longitudinal"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
@@ -78,7 +79,7 @@
     "nirs"
   ],
   "sizes": [
-    "2.07 GB (190 files)"
+    "183 MB (75 files)"
   ],
   "formats": [
     ".json",
@@ -90,5 +91,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "51e90581f8c03ababab2885a4cf82a5f8a2759ab4505ca13cdd85ee2f6126ed6"
+  "source_hash": "c41a69835f64adc414b07bc5bad792f1ff757448879d464ff4b2a79aea97368d"
 }
