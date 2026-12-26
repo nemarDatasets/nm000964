@@ -3,7 +3,7 @@
  "subject_regex": "/(?:sub|itomrep)(\\d+)_1\\.nirs$",
  "group_regex": "/(E[12]) raw files/",
  "task": "beliefvideos",
- "privacy_tokens_file": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/goal300/convert/cfg/osf_r463t/private/privacy_tokens.txt",
+ "privacy_tokens_file": "/path/to/workdir/fnirs-bids-20261104/goal300/convert/cfg/osf_r463t/private/privacy_tokens.txt",
  "subjects_expected": 34,
  "subjects_evidence": "The release holds 76 Homer .nirs files for 34 infants (E1 raw files: 14 infants sub<N>_<run>.nirs, E2 raw files: 20 infants itomrep<N>_<run>.nirs). Within each infant all run files carry the same intensity matrix d (byte-identical arrays, SHA-1 of d equal for every file of an infant, 34 distinct d over 76 files; goal300 Jobs g3w2-h13-r463t-insp/-insp2) and differ only in the stimulus marks of that run. Homer2 results/readme.txt: 'include the full pre-processed fNIRS data for all 34 participants used in our study (from Experiment 1 and Experiment 2 of the original Hyde et al., 2018 study)'. The paper's final sample is 33 (one further participant excluded as an outlier on the brain measure, Liu et al. 2025, Participants); the release does not say which one, so all 34 are converted.",
  "events_fixed": {

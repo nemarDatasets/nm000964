@@ -1,7 +1,7 @@
 {
  "id": "osf_r463t",
  "qc_version": "qc-1",
- "tree": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/osf_r463t/bids",
+ "tree": "/path/to/workdir/fnirs-bids-20261104/work/osf_r463t/bids",
  "n_recordings": 34,
  "n_read": 34,
  "read_errors": [],

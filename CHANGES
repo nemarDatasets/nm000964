@@ -1,3 +1,9 @@
+1.0.12	2026-12-26
+  - License set to CC-BY-4.0, the licence now listed on the OSF project; LICENSE file added.
+  - README: licence, source, participants, subject-label and code sections corrected to describe the files in this copy.
+  - code/: machine-specific paths and contact addresses replaced with placeholders.
+  - No recording, channel or event file changed.
+
 1.0.11 2026-12-02
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Enrichment: Name 'fNIRS of temporoparietal and frontal responses to false- and true-belief videos in infants (Liu et al. 2025)' -> author title.

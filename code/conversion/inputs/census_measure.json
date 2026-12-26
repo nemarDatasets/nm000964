@@ -1,7 +1,7 @@
 {
  "cid": "osf:r463t",
  "code": "census-2026-11-04c",
- "target_dir": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/raw/osf_r463t",
+ "target_dir": "/path/to/workdir/fnirs-bids-20261104/raw/osf_r463t",
  "time": "2026-11-06T15:31:06Z",
  "recordings": [
   {
