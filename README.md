@@ -20,12 +20,12 @@ The task label `beliefvideos` refers to infants watching a person and puppet in 
 
 ## Ethics
 
-The [manuscript distributed on OSF](/download) states in the Participants section
+The associated manuscript (doi:10.1016/j.cortex.2024.11.023) states in the Participants section
 
 > During all phases, the study was conducted with approval of the University of Illinois Office for Protection of Human Subjects. Written informed consent was obtained from a parent or guardian of all children before data collection at both timepoints.
 
 ## Reuse
 
-The original converter in `code/conversion/` requires a separate download of the OSF release. Its historical configuration predates age rounding. The optional analysis in `code/processing/` is separate from the raw measurements.
+Internal conversion scripts containing machine-specific paths were removed from this repository for publication; the original source data are archived at https://osf.io/r463t. The optional analysis in `code/processing/` is separate from the raw measurements.
 
 The [NeuralReport summary](derivatives/neuralreport/report.html) covers all 34 recordings.

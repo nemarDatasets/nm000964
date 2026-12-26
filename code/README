@@ -1,10 +1,8 @@
 # code/ of this NEMAR copy
 
-- conversion/scripts/: the fnirs_bids converter at commit d23b519bff, with machine-specific paths and contact addresses replaced by placeholders (the commit that wrote this tree; GeneratedBy in dataset_description.json), with this dataset's config (conversion/scripts/fnirs_bids/configs/osf_r463t.json when one was used).
-- conversion/inputs/: the census/plan records the converter reads for this dataset (file list, formats, metadata).
-- conversion/run.sh: the conversion command. It expects the OSF release (https://osf.io/r463t) downloaded to sourcedata/osf_r463t/; that folder is not part of this copy.
-- pipeline/: gate, load-check, deposit, QC and enrich scripts used by the campaign.
-- review/: the code review of this conversion, its fix verification, gate report, load check and deposit verification.
-- qc/: unit check (units.json) and channel-distribution check (channels.json, recordings.tsv); see qc/README. The PNG plots are not included; they can be regenerated with the conversion code.
-- processing/: config.py (MNE-BIDS-Pipeline-style settings) + fnirs_pipeline.py: one-command processing into derivatives/.
-- summary.json: conversion summary written by the converter.
+- conversion/: dataset configuration retained; internal conversion scripts (`fnirs_bids/convert.py`, `fnirs500/`, `reproduce.py`) and `census_measure.json` were removed for publication.
+- pipeline/: campaign scripts with `fnirs_deposit.sh` removed for publication.
+- review/: review/verification records (`paper_match/` removed for publication).
+- qc/: channel-distribution check (`channels.json`, `recordings.tsv`); `units.json` was removed for publication.
+- processing/: `config.py` + `fnirs_pipeline.py` (optional analysis separate from raw measurements).
+- summary.json: conversion summary.
