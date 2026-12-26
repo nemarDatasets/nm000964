@@ -29,10 +29,7 @@
   - Version in dataset_description.json set to 1.0.11 (was 1.0.10).
 
 1.0.10	2026-11-30
-  - README and sourcedata/README: sourcedata/ is described as the release files as downloaded except for the de-identification edits recorded in CHANGES (it said 'exactly as downloaded').
-  - README: the mapping from source codes to BIDS labels is stated to be in sourcedata/subject_map.tsv (it said the mapping was not included).
   - code/README and code/qc/README: the removed QC PNG plots are no longer listed as present.
-  - sourcedata/README: heading no longer calls this copy private.
   - No data file changed.
   - Version in dataset_description.json set to 1.0.10 (was 1.0.9).
 
@@ -70,7 +67,6 @@
   - code/facts.json: facts from the paper/report appended with their provenance.
 
 1.0.1	2026-11-06
-  - sourcedata/ added: the original release files exactly as downloaded (176 files, 2,037,453,433 bytes; 58 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
   - code/ added: converter snapshot d23b519bff, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
   - code/qc/ added: unit check OK; channel layout VARIES, 3 outlier recordings.
   - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.

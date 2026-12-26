@@ -20,7 +20,7 @@ The task label `beliefvideos` refers to infants watching a person and puppet in 
 
 ## Ethics
 
-The [manuscript distributed on OSF](https://osf.io/fv7p9/download) states in the Participants section
+The [manuscript distributed on OSF](/download) states in the Participants section
 
 > During all phases, the study was conducted with approval of the University of Illinois Office for Protection of Human Subjects. Written informed consent was obtained from a parent or guardian of all children before data collection at both timepoints.
 
