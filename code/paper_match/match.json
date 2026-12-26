@@ -30,7 +30,7 @@
    {
     "what": "data statement",
     "paper": "data and code at https://osf.io/r463t/",
-    "deposit": "ReferencesAndLinks doi:10.17605/osf.io/r463t, doi:10.1016/j.cortex.2024.11.023, doi:10.1523/JNEUROSCI.0264-17.2018",
+    "deposit": "ReferencesAndLinks https://osf.io/r463t, doi:10.1016/j.cortex.2024.11.023, doi:10.1523/JNEUROSCI.0264-17.2018",
     "quote": "The data and code used to generate statistical test results reported in this manuscript are currently available at https://osf.io/r463t/.",
     "location": "page 14",
     "source": "https://osf.io/fv7p9/download [open-access PDF (Unpaywall/OpenAlex location); paper doi:10.1016/j.cortex.2024.11.023; page 14, paragraph 38 of text/nm000964__1.txt]"

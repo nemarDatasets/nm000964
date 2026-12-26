@@ -4,7 +4,7 @@ This BIDS-NIRS dataset contains raw infant fNIRS intensity measurements from 34 
 
 ## Source
 
-Yiyu Liu and Daniel C. Hyde deposited the data at https://osf.io/r463t (DOI https://doi.org/10.17605/osf.io/r463t). The conversion uses file version 1 of all 76 Homer recordings under Data/Raw/fNIRS and of BrainBehaviorToM.csv, uploaded on 13 December 2024. The version refers to the individual OSF files. The OSF project lists CC BY 4.0 (CC-BY-4.0). See LICENSE for the full terms.
+Yiyu Liu and Daniel C. Hyde deposited the data at https://osf.io/r463t. The conversion uses file version 1 of all 76 Homer recordings under Data/Raw/fNIRS and of BrainBehaviorToM.csv, uploaded on 13 December 2024. The version refers to the individual OSF files. The OSF project lists CC BY 4.0 (CC-BY-4.0). See LICENSE for the full terms.
 
 The original [infant study](https://doi.org/10.1523/JNEUROSCI.0264-17.2018) and the [longitudinal study](https://doi.org/10.1016/j.cortex.2024.11.023) describe the acquisition and follow-up. The longitudinal paper reports its main analysis for 33 children after excluding one outlier. This dataset retains all 34 recordings from the OSF follow-up sample.
 

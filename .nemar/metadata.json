@@ -36,8 +36,8 @@
   ],
   "related_identifiers": [
     {
-      "identifier": "10.17605/osf.io/r463t",
-      "identifier_type": "DOI",
+      "identifier": "https://osf.io/r463t",
+      "identifier_type": "URL",
       "relation_type": "IsDerivedFrom"
     },
     {
