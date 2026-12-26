@@ -159,7 +159,7 @@ say "dupcheck fuzzy search ids (names do not contain the terms; not blocking): $
 say "dupcheck: $(grep -o 'API_LIST_N [0-9]*' $DUP) workdir_hits=$(grep -c WORKDIR_HIT $DUP) api='${HITS}' search='${SHITS}' reviewed='${REV}'"
 NLS=$(grep -o 'API_LIST_N [0-9]*' $DUP | awk '{print $2}'); [ "${NLS:-0}" -ge 300 ] || hold "NEMAR API listing failed or short (n=${NLS:-none})"
 # dep1024d(from c): cached PRIVATE inventory (work/dep1023e/privinv: private_inventory.json + dd/<nm>.{json,README}); no GitHub calls
-# dep1025a: + work/dep1025a/privinv_new = dataset_description/README of the 13 private repos created after that cache (nm000601-nm000614, fetched 25 Oct 03:4xZ)
+# dep1025a: + work/dep1025a/privinv_new = dataset_description/README of the 13 private repos created after that cache
 PIV=$ROOT/work/dep1023e/privinv
 for s in "${TERMS[@]}"; do grep -l -i -F "$s" $PIV/private_inventory.json $PIV/dd/* $ROOT/work/dep1025a/privinv_new/* $ROOT/work/dep1027lit/privinv_new/* $ROOT/work/dep1027herff/privinv_new/* 2>/dev/null | sed "s#^#PRIVINV_HIT term=$s file=#" >> $DUP; done
 PIH=$(grep PRIVINV_HIT $DUP | grep -oE "nm0[0-9]{5}" | sort -u | grep -v -E "^(${REV}none)$" | tr '\n' ' ')

@@ -7,7 +7,7 @@
    "file": "sub-01/nirs/sub-01_task-beliefvideos_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
-    "Unable to map the following column(s) to MNE:\ngroup: E1\ninfant_age_days: 240\nfollowup_age_days: 1531"
+    "Unable to map the following column(s) to MNE:\ngroup: E1\nage omitted\nage omitted"
    ],
    "n_ch": 24,
    "types": {
@@ -35,7 +35,7 @@
    "file": "sub-03/nirs/sub-03_task-beliefvideos_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
-    "Unable to map the following column(s) to MNE:\ngroup: E1\ninfant_age_days: 244\nfollowup_age_days: 1525"
+    "Unable to map the following column(s) to MNE:\ngroup: E1\nage omitted\nage omitted"
    ],
    "n_ch": 24,
    "types": {
@@ -63,7 +63,7 @@
    "file": "sub-05/nirs/sub-05_task-beliefvideos_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
-    "Unable to map the following column(s) to MNE:\ngroup: E1\ninfant_age_days: 199\nfollowup_age_days: 1474"
+    "Unable to map the following column(s) to MNE:\ngroup: E1\nage omitted\nage omitted"
    ],
    "n_ch": 24,
    "types": {
@@ -91,7 +91,7 @@
    "file": "sub-06/nirs/sub-06_task-beliefvideos_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
-    "Unable to map the following column(s) to MNE:\ngroup: E1\ninfant_age_days: 185\nfollowup_age_days: 1471"
+    "Unable to map the following column(s) to MNE:\ngroup: E1\nage omitted\nage omitted"
    ],
    "n_ch": 24,
    "types": {
@@ -119,7 +119,7 @@
    "file": "sub-07/nirs/sub-07_task-beliefvideos_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
-    "Unable to map the following column(s) to MNE:\ngroup: E1\ninfant_age_days: 188\nfollowup_age_days: 1501"
+    "Unable to map the following column(s) to MNE:\ngroup: E1\nage omitted\nage omitted"
    ],
    "n_ch": 24,
    "types": {
@@ -147,7 +147,7 @@
    "file": "sub-103/nirs/sub-103_task-beliefvideos_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
-    "Unable to map the following column(s) to MNE:\ngroup: E2\ninfant_age_days: 259\nfollowup_age_days: 2066"
+    "Unable to map the following column(s) to MNE:\ngroup: E2\nage omitted\nage omitted"
    ],
    "n_ch": 20,
    "types": {
@@ -175,7 +175,7 @@
    "file": "sub-106/nirs/sub-106_task-beliefvideos_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
-    "Unable to map the following column(s) to MNE:\ngroup: E2\ninfant_age_days: 253\nfollowup_age_days: 2022"
+    "Unable to map the following column(s) to MNE:\ngroup: E2\nage omitted\nage omitted"
    ],
    "n_ch": 20,
    "types": {
@@ -203,7 +203,7 @@
    "file": "sub-108/nirs/sub-108_task-beliefvideos_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
-    "Unable to map the following column(s) to MNE:\ngroup: E2\ninfant_age_days: 239\nfollowup_age_days: 1843"
+    "Unable to map the following column(s) to MNE:\ngroup: E2\nage omitted\nage omitted"
    ],
    "n_ch": 20,
    "types": {
@@ -231,7 +231,7 @@
    "file": "sub-11/nirs/sub-11_task-beliefvideos_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
-    "Unable to map the following column(s) to MNE:\ngroup: E1\ninfant_age_days: 189\nfollowup_age_days: 1502"
+    "Unable to map the following column(s) to MNE:\ngroup: E1\nage omitted\nage omitted"
    ],
    "n_ch": 24,
    "types": {
@@ -259,7 +259,7 @@
    "file": "sub-110/nirs/sub-110_task-beliefvideos_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
-    "Unable to map the following column(s) to MNE:\ngroup: E2\ninfant_age_days: 237\nfollowup_age_days: 1911"
+    "Unable to map the following column(s) to MNE:\ngroup: E2\nage omitted\nage omitted"
    ],
    "n_ch": 20,
    "types": {
@@ -287,7 +287,7 @@
    "file": "sub-112/nirs/sub-112_task-beliefvideos_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
-    "Unable to map the following column(s) to MNE:\ngroup: E2\ninfant_age_days: 261\nfollowup_age_days: 1871"
+    "Unable to map the following column(s) to MNE:\ngroup: E2\nage omitted\nage omitted"
    ],
    "n_ch": 20,
    "types": {
@@ -315,7 +315,7 @@
    "file": "sub-113/nirs/sub-113_task-beliefvideos_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
-    "Unable to map the following column(s) to MNE:\ngroup: E2\ninfant_age_days: 265\nfollowup_age_days: 1983"
+    "Unable to map the following column(s) to MNE:\ngroup: E2\nage omitted\nage omitted"
    ],
    "n_ch": 20,
    "types": {
@@ -343,7 +343,7 @@
    "file": "sub-114/nirs/sub-114_task-beliefvideos_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
-    "Unable to map the following column(s) to MNE:\ngroup: E2\ninfant_age_days: 278\nfollowup_age_days: 1879"
+    "Unable to map the following column(s) to MNE:\ngroup: E2\nage omitted\nage omitted"
    ],
    "n_ch": 20,
    "types": {
@@ -371,7 +371,7 @@
    "file": "sub-118/nirs/sub-118_task-beliefvideos_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
-    "Unable to map the following column(s) to MNE:\ngroup: E2\ninfant_age_days: 254\nfollowup_age_days: 1910"
+    "Unable to map the following column(s) to MNE:\ngroup: E2\nage omitted\nage omitted"
    ],
    "n_ch": 20,
    "types": {
@@ -399,7 +399,7 @@
    "file": "sub-119/nirs/sub-119_task-beliefvideos_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
-    "Unable to map the following column(s) to MNE:\ngroup: E2\ninfant_age_days: 258\nfollowup_age_days: 1997"
+    "Unable to map the following column(s) to MNE:\ngroup: E2\nage omitted\nage omitted"
    ],
    "n_ch": 20,
    "types": {
@@ -427,7 +427,7 @@
    "file": "sub-12/nirs/sub-12_task-beliefvideos_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
-    "Unable to map the following column(s) to MNE:\ngroup: E1\ninfant_age_days: 212\nfollowup_age_days: 1479"
+    "Unable to map the following column(s) to MNE:\ngroup: E1\nage omitted\nage omitted"
    ],
    "n_ch": 24,
    "types": {
@@ -455,7 +455,7 @@
    "file": "sub-121/nirs/sub-121_task-beliefvideos_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
-    "Unable to map the following column(s) to MNE:\ngroup: E2\ninfant_age_days: 271\nfollowup_age_days: 1938"
+    "Unable to map the following column(s) to MNE:\ngroup: E2\nage omitted\nage omitted"
    ],
    "n_ch": 20,
    "types": {
@@ -483,7 +483,7 @@
    "file": "sub-122/nirs/sub-122_task-beliefvideos_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
-    "Unable to map the following column(s) to MNE:\ngroup: E2\ninfant_age_days: 223\nfollowup_age_days: 1803"
+    "Unable to map the following column(s) to MNE:\ngroup: E2\nage omitted\nage omitted"
    ],
    "n_ch": 20,
    "types": {
@@ -511,7 +511,7 @@
    "file": "sub-128/nirs/sub-128_task-beliefvideos_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
-    "Unable to map the following column(s) to MNE:\ngroup: E2\ninfant_age_days: 231\nfollowup_age_days: 1878"
+    "Unable to map the following column(s) to MNE:\ngroup: E2\nage omitted\nage omitted"
    ],
    "n_ch": 20,
    "types": {
@@ -539,7 +539,7 @@
    "file": "sub-129/nirs/sub-129_task-beliefvideos_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
-    "Unable to map the following column(s) to MNE:\ngroup: E2\ninfant_age_days: 241\nfollowup_age_days: 1928"
+    "Unable to map the following column(s) to MNE:\ngroup: E2\nage omitted\nage omitted"
    ],
    "n_ch": 20,
    "types": {
@@ -567,7 +567,7 @@
    "file": "sub-132/nirs/sub-132_task-beliefvideos_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
-    "Unable to map the following column(s) to MNE:\ngroup: E2\ninfant_age_days: 222\nfollowup_age_days: 1836"
+    "Unable to map the following column(s) to MNE:\ngroup: E2\nage omitted\nage omitted"
    ],
    "n_ch": 20,
    "types": {
@@ -595,7 +595,7 @@
    "file": "sub-133/nirs/sub-133_task-beliefvideos_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
-    "Unable to map the following column(s) to MNE:\ngroup: E2\ninfant_age_days: 266\nfollowup_age_days: 1929"
+    "Unable to map the following column(s) to MNE:\ngroup: E2\nage omitted\nage omitted"
    ],
    "n_ch": 20,
    "types": {
@@ -623,7 +623,7 @@
    "file": "sub-136/nirs/sub-136_task-beliefvideos_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
-    "Unable to map the following column(s) to MNE:\ngroup: E2\ninfant_age_days: 232\nfollowup_age_days: 1916"
+    "Unable to map the following column(s) to MNE:\ngroup: E2\nage omitted\nage omitted"
    ],
    "n_ch": 20,
    "types": {
@@ -651,7 +651,7 @@
    "file": "sub-142/nirs/sub-142_task-beliefvideos_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
-    "Unable to map the following column(s) to MNE:\ngroup: E2\ninfant_age_days: 270\nfollowup_age_days: 1886"
+    "Unable to map the following column(s) to MNE:\ngroup: E2\nage omitted\nage omitted"
    ],
    "n_ch": 20,
    "types": {
@@ -679,7 +679,7 @@
    "file": "sub-143/nirs/sub-143_task-beliefvideos_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
-    "Unable to map the following column(s) to MNE:\ngroup: E2\ninfant_age_days: 201\nfollowup_age_days: 1819"
+    "Unable to map the following column(s) to MNE:\ngroup: E2\nage omitted\nage omitted"
    ],
    "n_ch": 20,
    "types": {
@@ -707,7 +707,7 @@
    "file": "sub-145/nirs/sub-145_task-beliefvideos_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
-    "Unable to map the following column(s) to MNE:\ngroup: E2\ninfant_age_days: 270\nfollowup_age_days: 1869"
+    "Unable to map the following column(s) to MNE:\ngroup: E2\nage omitted\nage omitted"
    ],
    "n_ch": 20,
    "types": {
@@ -735,7 +735,7 @@
    "file": "sub-146/nirs/sub-146_task-beliefvideos_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
-    "Unable to map the following column(s) to MNE:\ngroup: E2\ninfant_age_days: 214\nfollowup_age_days: 1851"
+    "Unable to map the following column(s) to MNE:\ngroup: E2\nage omitted\nage omitted"
    ],
    "n_ch": 20,
    "types": {
@@ -763,7 +763,7 @@
    "file": "sub-16/nirs/sub-16_task-beliefvideos_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
-    "Unable to map the following column(s) to MNE:\ngroup: E1\ninfant_age_days: 203\nfollowup_age_days: 1472"
+    "Unable to map the following column(s) to MNE:\ngroup: E1\nage omitted\nage omitted"
    ],
    "n_ch": 24,
    "types": {
@@ -791,7 +791,7 @@
    "file": "sub-17/nirs/sub-17_task-beliefvideos_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
-    "Unable to map the following column(s) to MNE:\ngroup: E1\ninfant_age_days: 290\nfollowup_age_days: 1523"
+    "Unable to map the following column(s) to MNE:\ngroup: E1\nage omitted\nage omitted"
    ],
    "n_ch": 24,
    "types": {
@@ -819,7 +819,7 @@
    "file": "sub-22/nirs/sub-22_task-beliefvideos_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
-    "Unable to map the following column(s) to MNE:\ngroup: E1\ninfant_age_days: 249\nfollowup_age_days: 2195"
+    "Unable to map the following column(s) to MNE:\ngroup: E1\nage omitted\nage omitted"
    ],
    "n_ch": 24,
    "types": {
@@ -847,7 +847,7 @@
    "file": "sub-25/nirs/sub-25_task-beliefvideos_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
-    "Unable to map the following column(s) to MNE:\ngroup: E1\ninfant_age_days: 208\nfollowup_age_days: 2182"
+    "Unable to map the following column(s) to MNE:\ngroup: E1\nage omitted\nage omitted"
    ],
    "n_ch": 24,
    "types": {
@@ -875,7 +875,7 @@
    "file": "sub-26/nirs/sub-26_task-beliefvideos_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
-    "Unable to map the following column(s) to MNE:\ngroup: E1\ninfant_age_days: 193\nfollowup_age_days: 2179"
+    "Unable to map the following column(s) to MNE:\ngroup: E1\nage omitted\nage omitted"
    ],
    "n_ch": 24,
    "types": {
@@ -903,7 +903,7 @@
    "file": "sub-27/nirs/sub-27_task-beliefvideos_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
-    "Unable to map the following column(s) to MNE:\ngroup: E1\ninfant_age_days: 220\nfollowup_age_days: 2189"
+    "Unable to map the following column(s) to MNE:\ngroup: E1\nage omitted\nage omitted"
    ],
    "n_ch": 24,
    "types": {
@@ -931,7 +931,7 @@
    "file": "sub-28/nirs/sub-28_task-beliefvideos_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
-    "Unable to map the following column(s) to MNE:\ngroup: E1\ninfant_age_days: 246\nfollowup_age_days: 2227"
+    "Unable to map the following column(s) to MNE:\ngroup: E1\nage omitted\nage omitted"
    ],
    "n_ch": 24,
    "types": {

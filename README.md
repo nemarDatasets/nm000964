@@ -1,0 +1,31 @@
+# Longitudinal relation between neural sensitivity to theory of mind in infancy and explicit theory of mind reasoning in childhood
+
+This BIDS-NIRS dataset contains raw infant fNIRS intensity measurements from 34 children who later took part in a study of theory of mind. Each child has one continuous SNIRF recording. The childhood behavioral assessments are outside the scope of this conversion.
+
+## Source
+
+Yiyu Liu and Daniel C. Hyde deposited the data at https://osf.io/r463t (DOI https://doi.org/10.17605/osf.io/r463t). The conversion uses file version 1 of all 76 Homer recordings under Data/Raw/fNIRS and of BrainBehaviorToM.csv, uploaded on 13 December 2024. The version refers to the individual OSF files. The OSF project lists CC BY 4.0 (CC-BY-4.0). See LICENSE for the full terms.
+
+The original [infant study](https://doi.org/10.1523/JNEUROSCI.0264-17.2018) and the [longitudinal study](https://doi.org/10.1016/j.cortex.2024.11.023) describe the acquisition and follow-up. The longitudinal paper reports its main analysis for 33 children after excluding one outlier. This dataset retains all 34 recordings from the OSF follow-up sample.
+
+## Recordings and participants
+
+The TechEn CW6 measured continuous-wave intensity at 690 and 830 nm. Acquisition and deposited sampling rates are both 50 Hz. Experiment 1 (group E1, 14 infants) used 12 source–detector pairs and Experiment 2 (E2, 20 infants) used 10. Each pair contributes two wavelength channels, giving 24 or 20 channels per recording. Physical intensity units are unspecified. The optode coordinates represent a flat probe layout.
+
+The source run files for each infant contain the same continuous intensity series with different stimulus marks. The converter used the first file for the intensity matrix, time vector and probe geometry, and combined marks from all runs in the event tables. The 34 recordings total about 5.65 hours. The conversion omits auxiliary analog signals, Homer processing results, behavioral scores, task stimuli and native source files. The participant table retains the experiment and ages at both visits rounded to three-month intervals.
+
+## Events
+
+The task label `beliefvideos` refers to infants watching a person and puppet in three conditions. In direct perception (DP) the boxes are transparent. In true belief (TB) the person sees the object move. In false belief (FB) the person looks away during the move. These correspond to Homer columns 1, 2 and 3 in the source analysis script fNIRS_analysis_cortex.m. Use the events.tsv tables for all 228 onsets, 76 per condition. The SNIRF stimulus groups reflect the first run file only. The source marks onsets without durations.
+
+## Ethics
+
+The [manuscript distributed on OSF](https://osf.io/fv7p9/download) states in the Participants section
+
+> During all phases, the study was conducted with approval of the University of Illinois Office for Protection of Human Subjects. Written informed consent was obtained from a parent or guardian of all children before data collection at both timepoints.
+
+## Reuse
+
+The original converter in `code/conversion/` requires a separate download of the OSF release. Its historical configuration predates age rounding. The optional analysis in `code/processing/` is separate from the raw measurements.
+
+The [NeuralReport summary](derivatives/neuralreport/report.html) covers all 34 recordings.

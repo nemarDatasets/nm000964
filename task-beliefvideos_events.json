@@ -8,7 +8,12 @@
     "Units": "s"
   },
   "trial_type": {
-    "Description": "Condition / stimulus name as stored in the source file (SNIRF stim name, Homer CondNames or condition index, NIRx trigger code)"
+    "Description": "Video condition from the source analysis code, in order of the three Homer stimulus columns.",
+    "Levels": {
+      "DP": "Direct perception through transparent boxes",
+      "TB": "True belief, the person sees the object move",
+      "FB": "False belief, the person looks away as the object moves"
+    }
   },
   "value": {
     "Description": "Stimulus amplitude / marker value as stored in the source file"
