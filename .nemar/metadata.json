@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Longitudinal relation between neural sensitivity to theory of mind in infancy and explicit theory of mind reasoning in childhood",
-  "description": "Raw infant functional near-infrared spectroscopy (fNIRS) recordings from 34 children who watched videos of a person and a puppet in direct perception, true belief, and false belief conditions. The data were collected to test whether infant neural sensitivity to others' belief states predicts explicit theory of mind reasoning in later childhood. The dataset is a BIDS-NIRS conversion of the public OSF release, with continuous-wave SNIRF recordings and event tables.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a TechEn CW6 system at 690 and 830 nm, sampled at 50 Hz. Experiment 1 (14 infants) used 12 source-detector pairs and Experiment 2 (20 infants) used 10 pairs. Infants watched belief videos in three conditions (direct perception, true belief, false belief), with 76 onsets per condition across the dataset.",
+  "description": "Raw infant functional near-infrared spectroscopy (fNIRS) recordings from 34 children who later participated in a follow-up study of explicit theory of mind reasoning. Infants watched videos of a person and a puppet in direct perception, true belief and false belief conditions, recorded with a TechEn CW6 system at 690 and 830 nm. The dataset supports analysis of how infant neural sensitivity to others' belief states relates to later theory of mind in childhood.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a TechEn CW6 at 690 and 830 nm and 50 Hz sampling. Experiment 1 (14 infants) used 12 source-detector pairs and Experiment 2 (20 infants) used 10. Infants watched belief videos in direct perception, true belief and false belief conditions. Stimulus onsets were marked without durations. Each infant has one continuous SNIRF recording.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,7 +22,7 @@
       "term": "theory of mind"
     },
     {
-      "term": "infant"
+      "term": "infancy"
     },
     {
       "term": "false belief"
@@ -86,5 +86,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "0e40c1cc738e07c25cb3cc1d99ca63cb51da4860d6232a3ca23eb27fa44f5919"
+  "source_hash": "1f9fd19a96cf429673328dfffc5a1d30fff388a52101ac55e6bb032b4095baa3"
 }
