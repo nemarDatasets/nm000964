@@ -16,7 +16,7 @@ The source run files for each infant contain the same continuous intensity serie
 
 ## Events
 
-The task label `beliefvideos` refers to infants watching a person and puppet in three conditions. In direct perception (DP) the boxes are transparent. In true belief (TB) the person sees the object move. In false belief (FB) the person looks away during the move. These correspond to Homer columns 1, 2 and 3 in the source analysis script fNIRS_analysis_cortex.m. Use the events.tsv tables for all 228 onsets, 76 per condition. The SNIRF stimulus groups reflect the first run file only. The source marks onsets without durations.
+The task label `beliefvideos` refers to infants watching a person and puppet in three conditions. In direct perception (DP) the boxes are transparent. In true belief (TB) the person sees the object move. In false belief (FB) the person looks away during the move. These correspond to Homer condition names 1, 2 and 3 as interpreted by the source analysis script fNIRS_analysis_cortex.m. In two of the 76 files, four unused columns precede the active conditions. Use the events.tsv tables for all 228 onsets, 76 per condition. The SNIRF stimulus groups reflect the first run file only. The source marks onsets without durations.
 
 ## Ethics
 

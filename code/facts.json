@@ -29,7 +29,7 @@
       "quote": "@ hmrIntensity2OD dod (d"
     },
     "events": {
-      "value": "stimulus marks of all run files per infant merged; s column 1 = DP (direct perception), 2 = TB (true belief), 3 = FB (false belief); one mark per condition per run",
+      "value": "stimulus marks of all run files per infant merged; Homer condition name 1 = DP (direct perception), 2 = TB (true belief), 3 = FB (false belief); one mark per condition per run",
       "confidence": "stated",
       "source": "release Code/Data processing and Analysis/fNIRS data processing Matlab code/fNIRS_analysis_cortex.m (condition index order of Homer2 dcAvg = CondNames '1','2','3'); run-per-file structure: Hyde et al. 2018 Data processing; marks read in Job g3w2-h13-r463t-insp2 (76 files, 228 marks, 76 per condition)",
       "quote": "finalextract_DP(:,2)=subchandata(:,3,3)-subchandata(:,3,1); ... xlswrite(\"finalextractFB_DP.xlsx\" ...); subchandata(:,3,3)-subchandata(:,3,2) -> finalextractFB_TB; subchandata(:,3,1)-subchandata(:,3,2) -> finalextractDP_TB; Hyde 2018: 'each run of the experiment was isolated from the continuous data and processed as a separate file'"

@@ -8,7 +8,7 @@
     "Units": "s"
   },
   "trial_type": {
-    "Description": "Video condition from the source analysis code, in order of the three Homer stimulus columns.",
+    "Description": "Video condition from the source analysis code. Homer condition names 1, 2 and 3 correspond to DP, TB and FB, respectively.",
     "Levels": {
       "DP": "Direct perception through transparent boxes",
       "TB": "True belief, the person sees the object move",

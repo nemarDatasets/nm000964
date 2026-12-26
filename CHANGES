@@ -1,3 +1,6 @@
+1.0.14	2026-12-26
+  - Describe the Homer condition names and the extra unused columns in two source files. The 228 event onsets and labels are unchanged.
+
 1.0.13	2026-12-26
   - Add a NeuralReport summary for all 34 recordings and keep the report in regular Git.
   - Cite version 1 of the OSF recording files and reconcile 76 run files with 34 continuous recordings.
