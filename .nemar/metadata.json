@@ -2,9 +2,9 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Longitudinal relation between neural sensitivity to theory of mind in infancy and explicit theory of mind reasoning in childhood",
-  "description": "Raw infant functional near-infrared spectroscopy (fNIRS) recordings from 34 infants (about 6-9 months) who watched false-belief, true-belief and direct-perception videos. Data were collected over the right temporal-parietal junction and frontal regions, and are linked to later explicit theory of mind reasoning measured in childhood follow-up. The dataset supports analysis of whether infant neural sensitivity to others' belief states predicts later theory of mind. It is a BIDS-NIRS (SNIRF) conversion of the OSF release.",
-  "methods_description": "Recordings used a TechEn CW6 continuous-wave fNIRS system (690 and 830 nm, 50 Hz) over the right temporal-parietal junction and frontal regions. One continuous recording of about 5-15 minutes was made per infant while they watched false-belief, true-belief and direct-perception videos. Homer .nirs files were converted to SNIRF without signal changes.",
-  "license": "unknown",
+  "description": "Raw functional near-infrared spectroscopy (fNIRS) recordings from 34 infants (about 6-9 months old) who watched false-belief, true-belief and direct-perception videos. Recordings were made over the right temporal-parietal junction and frontal regions with a TechEn CW6 system. The infants come from Experiments 1 and 2 of Hyde et al. (2018). The data were used to test whether infant neural sensitivity to others' belief states predicts explicit theory of mind reasoning in childhood. This copy is a BIDS-NIRS (SNIRF) conversion of the OSF release.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a TechEn CW6 system at 50 Hz, using 690 and 830 nm wavelengths and a custom 12-channel probe over the right temporal-parietal and frontal regions. Infants viewed false-belief, true-belief and direct-perception videos in one continuous recording of about 5-15 minutes. Homer .nirs files were converted to SNIRF without filtering or resampling.",
+  "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
     "Yiyu Liu": {
@@ -31,7 +31,7 @@
       "term": "false belief"
     },
     {
-      "term": "longitudinal"
+      "term": "longitudinal study"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
@@ -91,5 +91,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "c41a69835f64adc414b07bc5bad792f1ff757448879d464ff4b2a79aea97368d"
+  "source_hash": "cd65d785f37c9b06c534f17477f6d7fb29454ad6cdd4cc89aa26abea8ee802ec"
 }
