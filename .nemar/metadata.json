@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Longitudinal relation between neural sensitivity to theory of mind in infancy and explicit theory of mind reasoning in childhood",
-  "description": "Raw infant functional near-infrared spectroscopy (fNIRS) recordings from 34 children who later took part in a follow-up study of explicit theory of mind reasoning. Infants watched videos of a person and a puppet in direct perception, true belief and false belief conditions while continuous-wave intensity was recorded. The dataset is intended for testing whether infant neural sensitivity to others' belief states predicts later theory of mind reasoning in childhood.",
-  "methods_description": "Continuous-wave fNIRS intensity was recorded with a TechEn CW6 system at 690 and 830 nm and 50 Hz. Experiment 1 (14 infants) used 12 source-detector pairs and Experiment 2 (20 infants) used 10. Infants watched belief videos in direct perception, true belief and false belief conditions, with onsets marked without durations. Data are stored as one SNIRF recording per child, with events combined across runs.",
+  "description": "Infant functional near-infrared spectroscopy (fNIRS) recordings from 34 children who watched videos of a person and puppet in direct perception, true belief, and false belief conditions. The recordings were later linked to childhood explicit theory of mind reasoning in a longitudinal follow-up. The dataset provides raw continuous-wave intensity data in BIDS-NIRS format with event tables and participant information.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a TechEn CW6 system at 690 and 830 nm and a 50 Hz sampling rate. Experiment 1 (14 infants) used 12 source-detector pairs and Experiment 2 (20 infants) used 10. Infants watched belief videos in three conditions: direct perception, true belief, and false belief.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -28,16 +28,10 @@
       "term": "false belief"
     },
     {
-      "term": "temporoparietal junction"
-    },
-    {
       "term": "longitudinal study"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "temporoparietal junction"
     }
   ],
   "related_identifiers": [
@@ -92,5 +86,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "69b04a766bcd3cd8c0e7b8bd409bb9f00aa6c0bd84f3e97a15fe924f3612e305"
+  "source_hash": "8cd95151d2f8140db64145adc950df2e7837009560d1e8d6103867a5d1d23b71"
 }
