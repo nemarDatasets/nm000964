@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Longitudinal relation between neural sensitivity to theory of mind in infancy and explicit theory of mind reasoning in childhood",
-  "description": "Raw functional near-infrared spectroscopy (fNIRS) recordings from 34 infants (about 6-9 months old) who watched false-belief, true-belief and direct-perception videos. Recordings were made over the right temporal-parietal junction and frontal regions with a TechEn CW6 system. The infants come from Experiments 1 and 2 of Hyde et al. (2018). The data were used to test whether infant neural sensitivity to others' belief states predicts explicit theory of mind reasoning in childhood. This copy is a BIDS-NIRS (SNIRF) conversion of the OSF release.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a TechEn CW6 system at 50 Hz, using 690 and 830 nm wavelengths and a custom 12-channel probe over the right temporal-parietal and frontal regions. Infants viewed false-belief, true-belief and direct-perception videos in one continuous recording of about 5-15 minutes. Homer .nirs files were converted to SNIRF without filtering or resampling.",
+  "description": "Raw infant functional near-infrared spectroscopy (fNIRS) recordings from 34 children who watched videos of a person and a puppet in direct perception, true belief, and false belief conditions. The data were collected to test whether infant neural sensitivity to others' belief states predicts explicit theory of mind reasoning in later childhood. The dataset is a BIDS-NIRS conversion of the public OSF release, with continuous-wave SNIRF recordings and event tables.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a TechEn CW6 system at 690 and 830 nm, sampled at 50 Hz. Experiment 1 (14 infants) used 12 source-detector pairs and Experiment 2 (20 infants) used 10 pairs. Infants watched belief videos in three conditions (direct perception, true belief, false belief), with 76 onsets per condition across the dataset.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,10 +22,7 @@
       "term": "theory of mind"
     },
     {
-      "term": "infancy"
-    },
-    {
-      "term": "temporal-parietal junction"
+      "term": "infant"
     },
     {
       "term": "false belief"
@@ -34,10 +31,7 @@
       "term": "longitudinal study"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "temporoparietal junction"
     }
   ],
   "related_identifiers": [
@@ -82,6 +76,7 @@
     "183 MB (75 files)"
   ],
   "formats": [
+    ".html",
     ".json",
     ".md",
     ".py",
@@ -91,5 +86,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "cd65d785f37c9b06c534f17477f6d7fb29454ad6cdd4cc89aa26abea8ee802ec"
+  "source_hash": "0e40c1cc738e07c25cb3cc1d99ca63cb51da4860d6232a3ca23eb27fa44f5919"
 }
