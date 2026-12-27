@@ -1,3 +1,7 @@
+1.0.16	2026-12-27
+  - Clarified dataset Name and README heading to specify infant fNIRS belief-video recordings.
+  - Clarified that the OSF project URL https://osf.io/r463t corresponds to DOI-form identifier 10.17605/osf.io/r463t.
+
 1.0.15	2026-12-26
   - Cite the OSF project by its canonical URL throughout. OSF lists no registered DOI for this project.
 
