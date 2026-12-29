@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Longitudinal relation between neural sensitivity to theory of mind in infancy and explicit theory of mind reasoning in childhood: infant fNIRS belief-video recordings",
-  "description": "Raw infant functional near-infrared spectroscopy (fNIRS) recordings from 34 children who watched videos of a person and puppet in direct perception, true belief and false belief conditions. The infants later took part in a follow-up study of explicit theory of mind reasoning in childhood. The dataset is a BIDS-NIRS conversion of an OSF deposit, with continuous-wave intensity data, event tables, and channel quality annotations.",
-  "methods_description": "Continuous-wave fNIRS intensity was recorded with a TechEn CW6 system at 690 and 830 nm, sampled at 50 Hz. Experiment 1 (14 infants) used 12 source-detector pairs and Experiment 2 (20 infants) used 10. Infants watched belief-video conditions (direct perception, true belief, false belief). Channels were marked bad based on low light level and absence of a detectable heartbeat.",
+  "description": "This BIDS-NIRS dataset contains raw continuous-wave infant fNIRS recordings from 34 children who watched videos of a person and a puppet in direct perception, true belief and false belief conditions. The recordings come from a longitudinal study relating infant neural sensitivity to others' belief states to explicit theory of mind reasoning in later childhood. Each child has one SNIRF recording, with event tables marking condition onsets.",
+  "methods_description": "Continuous-wave fNIRS intensity was recorded with a TechEn CW6 at 690 and 830 nm and a 50 Hz sampling rate. Experiment 1 (14 infants) used 12 source-detector pairs and Experiment 2 (20 infants) used 10, giving 24 or 20 channels per recording. Infants watched belief videos in three conditions (direct perception, true belief, false belief). Channel quality was assessed from light level and the presence of a heartbeat signal.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,10 +19,17 @@
       "term": "fNIRS"
     },
     {
-      "term": "theory of mind"
+      "term": "near-infrared spectroscopy"
     },
     {
-      "term": "infant"
+      "term": "Theory of Mind",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D056345"
+    },
+    {
+      "term": "Infant",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007223"
     },
     {
       "term": "false belief"
@@ -32,11 +39,6 @@
     },
     {
       "term": "temporoparietal junction"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -91,5 +93,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "a893e81311738321454b0e997bdacdec6c28ef34b568f0350e9304698607391f"
+  "source_hash": "34ce31917169077d3e8ce12994f101379b78b123be07e7f52c0d95ac97390755"
 }
