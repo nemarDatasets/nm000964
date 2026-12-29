@@ -1,78 +1,54 @@
 1.0.16	2026-12-27
-  - Clarified dataset Name and README heading to specify infant fNIRS belief-video recordings.
-  - Clarified that the OSF project URL https://osf.io/r463t corresponds to DOI-form identifier 10.17605/osf.io/r463t.
+  - Marked 10 channel entries without light bad in sub-01; README describes them (2026-12-29). No recording changed.
+  - code/: neutral wording and placeholders; neuralreport title equal to the Name; this history shortened (2026-12-29).
+  - Name and README heading specify infant fNIRS belief-video recordings. The OSF project https://osf.io/r463t has the DOI-form identifier 10.17605/osf.io/r463t.
 
 1.0.15	2026-12-26
-  - Cite the OSF project by its canonical URL throughout. OSF lists no registered DOI for this project.
+  - OSF project cited by its URL; OSF lists no registered DOI for it.
 
 1.0.14	2026-12-26
-  - Describe the Homer condition names and the extra unused columns in two source files. The 228 event onsets and labels are unchanged.
+  - Homer condition names and the unused columns in two source files described. The 228 event onsets and labels are unchanged.
 
 1.0.13	2026-12-26
-  - Add a NeuralReport summary for all 34 recordings and keep the report in regular Git.
-  - Cite version 1 of the OSF recording files and reconcile 76 run files with 34 continuous recordings.
-  - Round both ages to three-month intervals and omit exact ages from the saved load checks.
-  - Prevent the bundled enrichment script from copying a subject map into the dataset.
-  - Define the three video conditions and remove unrelated private repository references from pipeline comments.
+  - neuralreport for all 34 recordings. Version 1 of the OSF recording files cited; 76 run files give 34 continuous recordings.
+  - Ages rounded to three-month intervals. The three video conditions defined.
 
 1.0.12	2026-12-26
-  - License set to CC-BY-4.0, the licence now listed on the OSF project; LICENSE file added.
-  - README: licence, source, participants, subject-label and code sections corrected to describe the files in this copy.
-  - code/: machine-specific paths and contact addresses replaced with placeholders.
-  - No recording, channel or event file changed.
+  - License set to CC-BY-4.0, as listed on the OSF project; LICENSE added. README sections corrected; placeholders in code/. No recording, channel or event file changed.
 
 1.0.11	2026-12-02
-  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
-  - Enrichment: Name 'fNIRS of temporoparietal and frontal responses to false- and true-belief videos in infants (Liu et al. 2025)' -> author title.
-  - Enrichment: deprivate README.
-  - Enrichment: deprivate GeneratedBy.
-  - Enrichment: SourceDatasets DOI bare.
-  - Enrichment: README citation section.
-  - Enrichment: README licence/ethics status.
-  - Enrichment: README at-a-glance.
-  - Version in dataset_description.json set to 1.0.11 (was 1.0.10).
+  - Source files removed (2026-12-25); no recording, channel or event file changed.
+  - Name set to the authors' title. README: citation, licence, ethics and at-a-glance sections.
 
 1.0.10	2026-11-30
-  - code/README and code/qc/README: the removed QC PNG plots are no longer listed as present.
-  - No data file changed.
-  - Version in dataset_description.json set to 1.0.10 (was 1.0.9).
+  - code/README and code/qc/README: removed plots no longer listed. No data file changed.
 
 1.0.9	2026-11-29
-  - Nine follow-up workbooks converted to tab-separated text, one table per sheet. Original workbooks removed.
-  - Version in dataset_description.json set to 1.0.9 (was 1.0.8).
+  - Nine source workbooks converted to tab-separated text.
 
 1.0.8	2026-11-29
-  - Removed (images, documents or editor debris flagged by the identifier screen; none is a recording): code/qc/ (3: channels_distribution.png, channels_quality.png, channels_sd_heatmap.png); sourcedata/osf_r463t/Code/Stimuli/Executive Function Tasks/EF tasks offline version eprime2/Arrows/ (3: arrowleft.bmp, arrowright.bmp, blank.bmp); sourcedata/osf_r463t/Code/Stimuli/Executive Function Tasks/EF tasks offline version eprime2/GoNoGo/ (18: bull.bmp, bunny.bmp, chicken.bmp, cow.bmp, ...); sourcedata/osf_r463t/Code/Stimuli/Executive Function Tasks/EF tasks online version pavlovia/Arrows/resources/ (5: arrowleft.bmp, arrowright.bmp, instructions1.png, instructions2.png, ...); sourcedata/osf_r463t/Code/Stimuli/Executive Function Tasks/EF tasks online version pavlovia/GoNoGo/ (1: instructions.pptx); sourcedata/osf_r463t/Code/Stimuli/Executive Function Tasks/EF tasks online version pavlovia/GoNoGo/resources/ (19: bull.bmp, bull.png, chicken.bmp, chicken.png, ...); sourcedata/osf_r463t/Data/Raw/Executive Function/ (1: .DS_Store); sourcedata/osf_r463t/Data/Raw/Executive Function/Pavlovia Online/ (1: .DS_Store); sourcedata/osf_r463t/Data/Raw/Executive Function/Pavlovia Online/Arrows/ (1: .DS_Store); sourcedata/osf_r463t/Data/Raw/Executive Function/Pavlovia Online/GoNoGo/ (1: .DS_Store); sourcedata/osf_r463t/preprint/ (1: Liuetal_11.19.24_full.pdf).
-  - The QC plots in code/qc/ can be regenerated with the conversion code; the QC summary in the README is unchanged.
-  - Version in dataset_description.json set to 1.0.8 (was 1.0.7).
+  - Images, documents and editor debris removed, among them 3 QC plots; none was a recording. The plots can be made again with the conversion code.
 
 1.0.7	2026-11-18
-  - Version 1.0.7 recorded in dataset_description.json.
+  - Version recorded in dataset_description.json.
 
 1.0.6	2026-11-17
-  - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
+  - Outdated README note removed; signal data were not changed.
 
 1.0.5	2026-11-14
-  - Name changed to "fNIRS of temporoparietal and frontal responses to false- and true-belief videos in infants (Liu et al. 2025)" (was "Infant fNIRS over temporal-parietal and frontal cortex during false- and true-belief videos (Liu et al. 2025)"); README title updated to match
-  - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
-  - Paper DOI badge added to README (for the EEGDash 'Read paper' link)
+  - Name changed (no longer in use). GeneratedBy CodeURL points to code/. Paper DOI badge added to the README.
 
 1.0.4	2026-11-13
-  - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
+  - Paper notes reworded; no fact or value changed.
 
 1.0.3	2026-11-10
-  - Track 2 enrichment (Bruno 2026-11-09), missing values only: nothing already in the deposit was changed.
-  - dataset_description.json: Funding added (1 entry), copied verbatim (funder and award) from the Crossref record of the dataset paper (doi:10.1016/j.cortex.2024.11.023).
+  - Funding added from the Crossref record of the paper (doi:10.1016/j.cortex.2024.11.023).
 
 1.0.2	2026-11-09
-  - No copy of the paper added: the licence of the available copy (unknown (OA location without licence)) does not allow redistribution; citation and short quotes only.
-  - dataset_description.json: EthicsApprovals added (only fields that were missing).
-  - code/facts.json: facts from the paper/report appended with their provenance.
+  - EthicsApprovals added; code/facts.json: facts from the paper with their provenance.
 
 1.0.1	2026-11-06
-  - code/ added: converter snapshot d23b519bff, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
-  - code/qc/ added: unit check OK; channel layout VARIES, 3 outlier recordings.
-  - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
+  - code/ added: converter, dataset config, quality checks (units OK; channel layout varies, 3 outlier recordings) and an example processing script.
 
 1.0.0	2026-11-06
-  - Initial private NEMAR copy.
+  - Initial NEMAR copy.

@@ -14,6 +14,10 @@ The TechEn CW6 measured continuous-wave intensity at 690 and 830 nm. Acquisition
 
 The source run files for each infant contain the same continuous intensity series with different stimulus marks. The converter used the first file for the intensity matrix, time vector and probe geometry, and combined marks from all runs in the event tables. The 34 recordings total about 5.65 hours. The conversion omits auxiliary analog signals, Homer processing results, behavioral scores, task stimuli and native source files. The participant table retains the experiment and ages at both visits rounded to three-month intervals.
 
+## Channel quality
+
+All 736 channel entries were measured. In sub-01, 10 of the 24 entries are marked `bad` in the channels table: S1-D2, S2-D2, S4-D18, S4-D19 and S4-D20 at both wavelengths. Their light level is below 0.3% of the usual level of the recording (median over its channels), and neither of two tests found a heartbeat. The first test looks for a peak at the pulse frequency in the spectrum of the channel, for infants between 1 and 2.5 Hz; the second compares the channel with the common pulse of the bright channels. The other 33 recordings have no dark channel.
+
 ## Events
 
 The task label `beliefvideos` refers to infants watching a person and puppet in three conditions. In direct perception (DP) the boxes are transparent. In true belief (TB) the person sees the object move. In false belief (FB) the person looks away during the move. These correspond to Homer condition names 1, 2 and 3 as interpreted by the source analysis script fNIRS_analysis_cortex.m. In two of the 76 files, four unused columns precede the active conditions. Use the events.tsv tables for all 228 onsets, 76 per condition. The SNIRF stimulus groups reflect the first run file only. The source marks onsets without durations.

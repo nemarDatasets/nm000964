@@ -2,7 +2,7 @@
   "qc_passed": true,
   "generated_at": "2026-12-26T13:33:29+00:00",
   "dataset_id": "nm000964",
-  "dataset_title": "Longitudinal relation between neural sensitivity to theory of mind in infancy and explicit theory of mind reasoning in childhood",
+  "dataset_title": "Longitudinal relation between neural sensitivity to theory of mind in infancy and explicit theory of mind reasoning in childhood: infant fNIRS belief-video recordings",
   "modality": "fnirs",
   "wrapper_class": "BidsFnirs",
   "tier": "light",
@@ -24,7 +24,7 @@
       24
     ]
   },
-  "bad_channel_fraction": 0.0,
+  "bad_channel_fraction": 0.013587,
   "corrupt_recordings": 0,
   "all_nan_recordings": 0,
   "all_flatline_recordings": 0,

@@ -14,7 +14,7 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Name": "fnirs_bids converter (code/conversion/scripts/fnirs_bids)",
       "Version": "d23b519bff",
       "CodeURL": "https://github.com/nemarDatasets/nm000964/tree/main/code",
       "Description": "Conversion of the public release to BIDS-NIRS for this NEMAR deposit"

@@ -1,4 +1,4 @@
-"""Ready-to-process load check (Bruno 4 Nov 21:37): every recording of a BIDS-NIRS tree must load with
+"""Ready-to-process load check (4 Nov): every recording of a BIDS-NIRS tree must load with
 mne_bids.read_raw_bids with fNIRS channel types, a sampling frequency equal to the sidecar, events = annotations,
 and plausible units. Read-only on the tree. Writes <out>/<id>.json and appends one line per dataset to <out>/summary.tsv.
 
