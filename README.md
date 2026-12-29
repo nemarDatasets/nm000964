@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000964-blue)](https://doi.org/10.82901/nemar.nm000964)
+
 # Longitudinal relation between neural sensitivity to theory of mind in infancy and explicit theory of mind reasoning in childhood: infant fNIRS belief-video recordings
 
 This BIDS-NIRS dataset contains raw infant fNIRS intensity measurements from 34 children who later took part in a study of theory of mind. Each child has one continuous SNIRF recording. The childhood behavioral assessments are outside the scope of this conversion.
