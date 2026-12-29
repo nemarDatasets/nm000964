@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Longitudinal relation between neural sensitivity to theory of mind in infancy and explicit theory of mind reasoning in childhood: infant fNIRS belief-video recordings",
-  "description": "Raw infant functional near-infrared spectroscopy (fNIRS) recordings from 34 children who watched videos of a person and puppet in direct perception, true belief, and false belief conditions. The infants later took part in a childhood theory of mind study, enabling analysis of how infant neural sensitivity to others' beliefs relates to later explicit theory of mind reasoning. The data are provided in BIDS-NIRS format with SNIRF recordings and event tables.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a TechEn CW6 system at 690 and 830 nm and 50 Hz sampling. Experiment 1 (14 infants) used 12 source-detector pairs and Experiment 2 (20 infants) used 10. Infants watched belief videos in three conditions (direct perception, true belief, false belief), with onset marks recorded for each.",
+  "description": "Raw infant functional near-infrared spectroscopy (fNIRS) recordings from 34 children who watched videos of a person and puppet in direct perception, true belief and false belief conditions. The infants later took part in a follow-up study of explicit theory of mind reasoning in childhood. The dataset is a BIDS-NIRS conversion of an OSF deposit, with continuous-wave intensity data, event tables, and channel quality annotations.",
+  "methods_description": "Continuous-wave fNIRS intensity was recorded with a TechEn CW6 system at 690 and 830 nm, sampled at 50 Hz. Experiment 1 (14 infants) used 12 source-detector pairs and Experiment 2 (20 infants) used 10. Infants watched belief-video conditions (direct perception, true belief, false belief). Channels were marked bad based on low light level and absence of a detectable heartbeat.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -28,10 +28,10 @@
       "term": "false belief"
     },
     {
-      "term": "temporoparietal junction"
+      "term": "longitudinal study"
     },
     {
-      "term": "longitudinal study"
+      "term": "temporoparietal junction"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
@@ -78,7 +78,7 @@
     "nirs"
   ],
   "sizes": [
-    "183 MB (75 files)"
+    "181 MB (35 files)"
   ],
   "formats": [
     ".html",
@@ -91,5 +91,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "ccecd97f2b9c2f674eb4683ca6c2272253ad234d6a4e3a35a8f0d113d66f4a35"
+  "source_hash": "a893e81311738321454b0e997bdacdec6c28ef34b568f0350e9304698607391f"
 }
